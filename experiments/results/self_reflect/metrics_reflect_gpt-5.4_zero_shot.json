@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_gpt-5.4_zero_shot",
+  "model": "gpt-5.4",
+  "strategy": "zero_shot",
+  "backend": "apiapi",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 30,
+  "avg_agent_steps": 3.0,
+  "avg_precision@1": 0.4333,
+  "avg_recall@1": 0.0486,
+  "avg_ndcg@1": 0.4333,
+  "avg_precision@5": 0.2467,
+  "avg_recall@5": 0.1187,
+  "avg_ndcg@5": 0.3035,
+  "avg_precision@10": 0.16,
+  "avg_recall@10": 0.1453,
+  "avg_ndcg@10": 0.2392,
+  "parse_ok": 30,
+  "parse_partial": 0,
+  "parse_failed": 0
+}

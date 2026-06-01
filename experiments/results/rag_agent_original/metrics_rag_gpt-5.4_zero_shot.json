@@ -1,0 +1,23 @@
+{
+  "run_tag": "rag_gpt-5.4_zero_shot",
+  "method": "RAG + LLM Agent",
+  "model": "gpt-5.4",
+  "strategy": "zero_shot",
+  "backend": "apiapi",
+  "rag_model": "all-MiniLM-L6-v2",
+  "rag_candidates": 30,
+  "n_total": 296,
+  "n_valid": 296,
+  "avg_precision@1": 0.3412,
+  "avg_recall@1": 0.0213,
+  "avg_ndcg@1": 0.3412,
+  "avg_precision@5": 0.2439,
+  "avg_recall@5": 0.0766,
+  "avg_ndcg@5": 0.2677,
+  "avg_precision@10": 0.201,
+  "avg_recall@10": 0.1173,
+  "avg_ndcg@10": 0.237,
+  "parse_ok": 296,
+  "parse_partial": 0,
+  "parse_failed": 0
+}

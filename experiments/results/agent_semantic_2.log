@@ -1,0 +1,24 @@
+'(ReadTimeoutError("SOCKSHTTPSConnectionPool(host='hf-mirror.com', port=443): Read timed out. (read timeout=10)"), '(Request ID: 2f0e7938-0e28-48e6-a8a2-ddc9e7422e65)')' thrown while requesting HEAD https://hf-mirror.com/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./sentence_bert_config.json
+Retrying in 1s [Retry 1/5].
+'(ProtocolError('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), '(Request ID: 1185d532-2e98-4262-b003-64ec0a91bbdf)')' thrown while requesting HEAD https://hf-mirror.com/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./sentence_bert_config.json
+Retrying in 2s [Retry 2/5].
+[Agent] Model: gemini-3-flash-preview | Strategy: zero_shot | Workers: 2
+  2 samples, 7928 candidates
+  Loading RAG retriever...
+[MovieRetriever] Loading embedding model...
+[MovieRetriever] Loading FAISS index...
+[MovieRetriever] Ready — 2703 movies loaded
+  RAG ready — 30 candidates per query (semantic)
+  Remaining: 2 samples
+
+
+==================================================
+  [Agent] gemini-3-flash-preview + zero_shot + RAG
+==================================================
+  P@10  = 0.4500
+  R@10  = 0.2975
+  NDCG@10 = 0.4196
+  Parse: ok=2 partial=0 failed=0
+
+  Summary → /Users/ryanwang/Desktop/数据科学实践/推荐Agent/movie_recommendation/results/rag_agent/metrics_rag_gemini-3-flash-preview_zero_shot_semantic_k30.json
+  Details → /Users/ryanwang/Desktop/数据科学实践/推荐Agent/movie_recommendation/results/rag_agent/results_rag_gemini-3-flash-preview_zero_shot_semantic_k30.json

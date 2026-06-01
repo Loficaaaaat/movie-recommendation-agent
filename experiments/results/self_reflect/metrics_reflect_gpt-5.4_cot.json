@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_gpt-5.4_cot",
+  "model": "gpt-5.4",
+  "strategy": "cot",
+  "backend": "apiapi",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 28,
+  "avg_agent_steps": 3.0,
+  "avg_precision@1": 0.3214,
+  "avg_recall@1": 0.04,
+  "avg_ndcg@1": 0.3214,
+  "avg_precision@5": 0.2643,
+  "avg_recall@5": 0.1276,
+  "avg_ndcg@5": 0.3031,
+  "avg_precision@10": 0.1679,
+  "avg_recall@10": 0.1499,
+  "avg_ndcg@10": 0.2402,
+  "parse_ok": 28,
+  "parse_partial": 0,
+  "parse_failed": 2
+}

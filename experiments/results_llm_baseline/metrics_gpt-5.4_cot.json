@@ -1,0 +1,21 @@
+{
+  "run_tag": "gpt-5.4_cot",
+  "model": "gpt-5.4",
+  "strategy": "cot",
+  "backend": "api_gpt54",
+  "base_url": "https://apiapi.chat/v1",
+  "n_total": 296,
+  "n_valid": 295,
+  "avg_precision@1": 0.3153,
+  "avg_recall@1": 0.0213,
+  "avg_ndcg@1": 0.3153,
+  "avg_precision@5": 0.24,
+  "avg_recall@5": 0.0785,
+  "avg_ndcg@5": 0.2598,
+  "avg_precision@10": 0.1956,
+  "avg_recall@10": 0.1191,
+  "avg_ndcg@10": 0.231,
+  "parse_ok": 295,
+  "parse_partial": 0,
+  "parse_failed": 1
+}

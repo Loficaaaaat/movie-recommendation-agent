@@ -1,0 +1,21 @@
+{
+  "run_tag": "gpt-5.4_zero_shot",
+  "model": "gpt-5.4",
+  "strategy": "zero_shot",
+  "backend": "apiapi",
+  "base_url": "https://apiapi.chat/v1",
+  "n_total": 296,
+  "n_valid": 296,
+  "avg_precision@1": 0.3176,
+  "avg_recall@1": 0.0217,
+  "avg_ndcg@1": 0.3176,
+  "avg_precision@5": 0.2514,
+  "avg_recall@5": 0.0801,
+  "avg_ndcg@5": 0.2711,
+  "avg_precision@10": 0.2007,
+  "avg_recall@10": 0.1203,
+  "avg_ndcg@10": 0.2371,
+  "parse_ok": 295,
+  "parse_partial": 1,
+  "parse_failed": 0
+}

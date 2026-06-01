@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_deepseek-chat_cot",
+  "model": "deepseek-chat",
+  "strategy": "cot",
+  "backend": "deepseek",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 29,
+  "avg_agent_steps": 3.0,
+  "avg_precision@1": 0.3793,
+  "avg_recall@1": 0.025,
+  "avg_ndcg@1": 0.3793,
+  "avg_precision@5": 0.2621,
+  "avg_recall@5": 0.1282,
+  "avg_ndcg@5": 0.3105,
+  "avg_precision@10": 0.2034,
+  "avg_recall@10": 0.1772,
+  "avg_ndcg@10": 0.2664,
+  "parse_ok": 29,
+  "parse_partial": 0,
+  "parse_failed": 1
+}

@@ -1,0 +1,23 @@
+{
+  "run_tag": "rag_deepseek-chat_zero_shot",
+  "method": "RAG + LLM Agent",
+  "model": "deepseek-chat",
+  "strategy": "zero_shot",
+  "backend": "deepseek",
+  "rag_model": "all-MiniLM-L6-v2",
+  "rag_candidates": 30,
+  "n_total": 296,
+  "n_valid": 296,
+  "avg_precision@1": 0.2635,
+  "avg_recall@1": 0.0178,
+  "avg_ndcg@1": 0.2635,
+  "avg_precision@5": 0.2264,
+  "avg_recall@5": 0.0645,
+  "avg_ndcg@5": 0.2387,
+  "avg_precision@10": 0.174,
+  "avg_recall@10": 0.0964,
+  "avg_ndcg@10": 0.2036,
+  "parse_ok": 289,
+  "parse_partial": 6,
+  "parse_failed": 1
+}

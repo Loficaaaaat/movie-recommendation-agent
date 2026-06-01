@@ -1,0 +1,29 @@
+Model: deepseek-chat | Strategy: zero_shot | Workers: 5
+  296 samples, 7928 candidates
+  Remaining: 296 samples
+
+  [20/296] P@10=0.1950 NDCG@10=0.2391
+  [40/296] P@10=0.2150 NDCG@10=0.2676
+  [60/296] P@10=0.2183 NDCG@10=0.2662
+  [80/296] P@10=0.2337 NDCG@10=0.2889
+  [100/296] P@10=0.2310 NDCG@10=0.2801
+  [120/296] P@10=0.2342 NDCG@10=0.2824
+  [140/296] P@10=0.2279 NDCG@10=0.2739
+  [160/296] P@10=0.2319 NDCG@10=0.2775
+  [180/296] P@10=0.2233 NDCG@10=0.2666
+  [200/296] P@10=0.2150 NDCG@10=0.2567
+  [220/296] P@10=0.2136 NDCG@10=0.2549
+  [240/296] P@10=0.2096 NDCG@10=0.2481
+  [260/296] P@10=0.2085 NDCG@10=0.2497
+  [280/296] P@10=0.2054 NDCG@10=0.2449
+
+==================================================
+  deepseek-chat + zero_shot
+==================================================
+  P@10  = 0.2047
+  R@10  = 0.1203
+  NDCG@10 = 0.2442
+  Parse: ok=288 partial=6 failed=2
+
+  Summary → /Users/ryanwang/Desktop/数据科学实践/推荐Agent/movie_recommendation/推荐prompt/../results_llm_baseline/metrics_deepseek-chat_zero_shot.json
+  Details → /Users/ryanwang/Desktop/数据科学实践/推荐Agent/movie_recommendation/推荐prompt/../results_llm_baseline/results_deepseek-chat_zero_shot.json

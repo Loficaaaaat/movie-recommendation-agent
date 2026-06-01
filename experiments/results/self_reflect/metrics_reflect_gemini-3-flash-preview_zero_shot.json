@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_gemini-3-flash-preview_zero_shot",
+  "model": "gemini-3-flash-preview",
+  "strategy": "zero_shot",
+  "backend": "apiapi",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 29,
+  "avg_agent_steps": 3.0,
+  "avg_precision@1": 0.2759,
+  "avg_recall@1": 0.0325,
+  "avg_ndcg@1": 0.2759,
+  "avg_precision@5": 0.2,
+  "avg_recall@5": 0.1015,
+  "avg_ndcg@5": 0.2335,
+  "avg_precision@10": 0.1724,
+  "avg_recall@10": 0.1493,
+  "avg_ndcg@10": 0.2184,
+  "parse_ok": 29,
+  "parse_partial": 0,
+  "parse_failed": 1
+}

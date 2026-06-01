@@ -1,0 +1,3749 @@
+[
+  {
+    "sample_idx": 0,
+    "query": "I want some recommendations of movies. One of my favorite movies is *Mulholland Dr.* (2001), and another that I really enjoy is *Black Swan* (2010). I am drawn to narratives that feature young girls engaging in intense, often crazy circumstances, exploring the weirder aspects of life and art. I appreciate performances that delve into the complexity of these experiences.",
+    "ground_truth": [
+      "Persona (1966)",
+      "Inland Empire (2006)",
+      "Antichrist (2009)",
+      "Le locataire (1976)",
+      "Altered States (1980)",
+      "Videodrome (1983)",
+      "Repulsion (1965)",
+      "The Red Shoes (1948)",
+      "Phantom of the Paradise (1974)",
+      "Suspiria (1977)",
+      "Mulholland Dr. (2001)",
+      "Black Swan (2010)",
+      "Blue Velvet (1986)",
+      "Heavenly Creatures (1994)",
+      "Being John Malkovich (1999)",
+      "The Prestige (2006)",
+      "Exam (2009)",
+      "Donnie Darko (2001)",
+      "All the Boys Love Mandy Lane (2006)"
+    ],
+    "n_gt": 19,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Persona (1966)\",\"year\":1966,\"reason\":\"A young woman's identity begins to dissolve in a radically psychological, performance-driven chamber piece that perfectly matches your interest in female subjectivity pushed into uncanny territory.\"},{\"rank\":2,\"title\":\"3 Women (1977)\",\"year\":1977,\"reason\":\"Altman's dreamlike study of young women slipping into shared identities captures the same eerie, art-inflected instability you seem to love.\"},{\"rank\":3,\"title\":\"Perfect Blue (1997)\",\"year\":1997,\"reason\":\"This fierce psychological descent follows a young performer whose reality fractures under fame, artifice, and obsession in a way that strongly echoes your taste.\"},{\"rank\":4,\"title\":\"Repulsion (1965)\",\"year\":1965,\"reason\":\"An intimate portrait of a young woman unraveling into hallucination and terror, it delivers the intense feminine interiority and madness-adjacent atmosphere you want.\"},{\"rank\":5,\"title\":\"The Red Shoes (1948)\",\"year\":1948,\"reason\":\"Its portrayal of a young ballerina consumed by artistic ambition offers a lush, emotionally extreme precursor to the art-versus-self tension you respond to.\"},{\"rank\":6,\"title\":\"Suspiria (1977)\",\"year\":1977,\"reason\":\"A young woman entering a sinister artistic institution, it fuses performance, femininity, and surreal menace into a highly stylized fever dream.\"},{\"rank\":7,\"title\":\"Inland Empire (2006)\",\"year\":2006,\"reason\":\"If what you value in surreal female-centered narratives is total psychological immersion, this is one of cinema's richest and strangest identity labyrinths.\"},{\"rank\":8,\"title\":\"The Neon Demon (2016)\",\"year\":2016,\"reason\":\"A young woman's passage through the grotesque aesthetics of beauty and performance makes this a sleek, vicious match for your attraction to art and madness.\"},{\"rank\":9,\"title\":\"Picnic at Hanging Rock (1975)\",\"year\":1975,\"reason\":\"Its haunting focus on adolescent girls, mystery, and the eerie pull of the irrational taps into the weirder, elusive emotional register you described.\"},{\"rank\":10,\"title\":\"Heavenly Creatures (1994)\",\"year\":1994,\"reason\":\"This intense portrait of two girls building a dangerous imaginative world together explores youthful obsession and emotional extremity with remarkable depth.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Persona (1966)",
+        "year": 1966,
+        "reason": "A young woman's identity begins to dissolve in a radically psychological, performance-driven chamber piece that perfectly matches your interest in female subjectivity pushed into uncanny territory.",
+        "aligned_title": "Persona (1966)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "3 Women (1977)",
+        "year": 1977,
+        "reason": "Altman's dreamlike study of young women slipping into shared identities captures the same eerie, art-inflected instability you seem to love.",
+        "aligned_title": "3 Women (1977)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Perfect Blue (1997)",
+        "year": 1997,
+        "reason": "This fierce psychological descent follows a young performer whose reality fractures under fame, artifice, and obsession in a way that strongly echoes your taste.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Repulsion (1965)",
+        "year": 1965,
+        "reason": "An intimate portrait of a young woman unraveling into hallucination and terror, it delivers the intense feminine interiority and madness-adjacent atmosphere you want.",
+        "aligned_title": "Repulsion (1965)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 5,
+        "title": "The Red Shoes (1948)",
+        "year": 1948,
+        "reason": "Its portrayal of a young ballerina consumed by artistic ambition offers a lush, emotionally extreme precursor to the art-versus-self tension you respond to.",
+        "aligned_title": "The Red Shoes (1948)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "Suspiria (1977)",
+        "year": 1977,
+        "reason": "A young woman entering a sinister artistic institution, it fuses performance, femininity, and surreal menace into a highly stylized fever dream.",
+        "aligned_title": "Suspiria (1977)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 7,
+        "title": "Inland Empire (2006)",
+        "year": 2006,
+        "reason": "If what you value in surreal female-centered narratives is total psychological immersion, this is one of cinema's richest and strangest identity labyrinths.",
+        "aligned_title": "Inland Empire (2006)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "The Neon Demon (2016)",
+        "year": 2016,
+        "reason": "A young woman's passage through the grotesque aesthetics of beauty and performance makes this a sleek, vicious match for your attraction to art and madness.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Picnic at Hanging Rock (1975)",
+        "year": 1975,
+        "reason": "Its haunting focus on adolescent girls, mystery, and the eerie pull of the irrational taps into the weirder, elusive emotional register you described.",
+        "aligned_title": "Picnic at Hanging Rock (1975)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Heavenly Creatures (1994)",
+        "year": 1994,
+        "reason": "This intense portrait of two girls building a dangerous imaginative world together explores youthful obsession and emotional extremity with remarkable depth.",
+        "aligned_title": "Heavenly Creatures (1994)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0526,
+      "ndcg@1": 1.0,
+      "precision@5": 0.6,
+      "recall@5": 0.1579,
+      "ndcg@5": 0.6164,
+      "precision@10": 0.6,
+      "recall@10": 0.3158,
+      "ndcg@10": 0.6154
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2233,
+      "completion_tokens": 508,
+      "total_tokens": 2741
+    }
+  },
+  {
+    "sample_idx": 1,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Battle Beyond the Stars (1980), Trancers (1984), and Robot Jox (1989). I am particularly fond of the Sci-Fi genre from the 80s, which is characterized by imaginative and futuristic themes.",
+    "ground_truth": [
+      "Electric Dreams (1984)",
+      "Miracle Mile (1988)",
+      "The Final Countdown (1980)",
+      "Dreamscape (1984)",
+      "The Ice Pirates (1984)",
+      "The Hidden (1987)",
+      "Alien Nation (1988)",
+      "Flash Gordon (1980)",
+      "Scanners (1981)",
+      "Heavy Metal (1981)",
+      "Starman (1984)",
+      "Enemy Mine (1985)",
+      "Re-Animator (1985)",
+      "Critters (1986)",
+      "Critters 2 (1988)",
+      "They Live (1988)",
+      "Millennium (1989)",
+      "Saturn 3 (1980)",
+      "The Terminator (1984)",
+      "Spacehunter: Adventures in the Forbidden Zone (1983)"
+    ],
+    "n_gt": 20,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"The Last Starfighter (1984)\",\n      \"year\": 1984,\n      \"reason\": \"This captures the exact 80s sci-fi spirit you seem to want: scrappy adventure, big imagination, and a proudly futuristic sense of wonder.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Spacehunter: Adventures in the Forbidden Zone (1983)\",\n      \"year\": 1983,\n      \"reason\": \"Its pulpy world-building, post-apocalyptic design, and unabashedly inventive B-movie energy align closely with your love of imaginative 80s sci-fi.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Enemy Mine (1985)\",\n      \"year\": 1985,\n      \"reason\": \"This delivers classic 80s speculative world-building while adding a sincere, adventurous human core beneath the futuristic premise.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Cherry 2000 (1987)\",\n      \"year\": 1987,\n      \"reason\": \"A wonderfully oddball blend of dystopian sci-fi, action, and retro-futurist charm that fits the cult 80s mode of your favorites.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The Ice Pirates (1984)\",\n      \"year\": 1984,\n      \"reason\": \"If you enjoy outer-space pulp with goofy invention and low-budget creativity, this scratches the same playful imaginative itch.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Arena (1989)\",\n      \"year\": 1989,\n      \"reason\": \"Its practical-effects aliens, underdog structure, and colorful futuristic setting make it a strong match for fun, unpretentious 80s sci-fi fandom.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Moon 44 (1990)\",\n      \"year\": 1990,\n      \"reason\": \"Though just outside the decade, it preserves the gritty industrial texture and practical-effects futurism that define late-80s cult science fiction.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Hardware (1990)\",\n      \"year\": 1990,\n      \"reason\": \"This is a darker, more aggressive extension of the mechanized futurism and cult-world atmosphere that likely appeals to you in Robot Jox.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Solarbabies (1986)\",\n      \"year\": 1986,\n      \"reason\": \"Its eccentric blend of youth adventure, dystopian imagery, and sincere retro-futurist ambition makes it a great deep-cut recommendation.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Saturn 3 (1980)\",\n      \"year\": 1980,\n      \"reason\": \"For a more ominous side of 80s sci-fi, this offers killer-robot tension and tactile analog futurism with strong cult appeal.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Last Starfighter (1984)",
+        "year": 1984,
+        "reason": "This captures the exact 80s sci-fi spirit you seem to want: scrappy adventure, big imagination, and a proudly futuristic sense of wonder.",
+        "aligned_title": "The Last Starfighter (1984)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Spacehunter: Adventures in the Forbidden Zone (1983)",
+        "year": 1983,
+        "reason": "Its pulpy world-building, post-apocalyptic design, and unabashedly inventive B-movie energy align closely with your love of imaginative 80s sci-fi.",
+        "aligned_title": "Spacehunter: Adventures in the Forbidden Zone (1983)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Enemy Mine (1985)",
+        "year": 1985,
+        "reason": "This delivers classic 80s speculative world-building while adding a sincere, adventurous human core beneath the futuristic premise.",
+        "aligned_title": "Enemy Mine (1985)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Cherry 2000 (1987)",
+        "year": 1987,
+        "reason": "A wonderfully oddball blend of dystopian sci-fi, action, and retro-futurist charm that fits the cult 80s mode of your favorites.",
+        "aligned_title": "Cherry 2000 (1987)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Ice Pirates (1984)",
+        "year": 1984,
+        "reason": "If you enjoy outer-space pulp with goofy invention and low-budget creativity, this scratches the same playful imaginative itch.",
+        "aligned_title": "The Ice Pirates (1984)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "Arena (1989)",
+        "year": 1989,
+        "reason": "Its practical-effects aliens, underdog structure, and colorful futuristic setting make it a strong match for fun, unpretentious 80s sci-fi fandom.",
+        "aligned_title": "Arena (1989)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Moon 44 (1990)",
+        "year": 1990,
+        "reason": "Though just outside the decade, it preserves the gritty industrial texture and practical-effects futurism that define late-80s cult science fiction.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Hardware (1990)",
+        "year": 1990,
+        "reason": "This is a darker, more aggressive extension of the mechanized futurism and cult-world atmosphere that likely appeals to you in Robot Jox.",
+        "aligned_title": "Hardware (1990)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Solarbabies (1986)",
+        "year": 1986,
+        "reason": "Its eccentric blend of youth adventure, dystopian imagery, and sincere retro-futurist ambition makes it a great deep-cut recommendation.",
+        "aligned_title": "Solarbabies (1986)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Saturn 3 (1980)",
+        "year": 1980,
+        "reason": "For a more ominous side of 80s sci-fi, this offers killer-robot tension and tactile analog futurism with strong cult appeal.",
+        "aligned_title": "Saturn 3 (1980)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.6,
+      "recall@5": 0.15,
+      "ndcg@5": 0.5148,
+      "precision@10": 0.4,
+      "recall@10": 0.2,
+      "ndcg@10": 0.3977
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2220,
+      "completion_tokens": 656,
+      "total_tokens": 2876
+    }
+  },
+  {
+    "sample_idx": 2,
+    "query": "I want some recommendations of movies. One of my favorite movies is The Lion King (1994). Some movies I really enjoy include The Lion King (1994) and The Secret Life of Walter Mitty (2013). I appreciate films that evoke powerful feelings and resonate emotionally. My preferred genres are Music, although I tend to avoid musicals.",
+    "ground_truth": [
+      "Drive (2011)",
+      "There Will Be Blood (2007)",
+      "American Beauty (1999)",
+      "Moulin Rouge! (2001)",
+      "Chung Hing sam lam (1994)",
+      "C.R.A.Z.Y. (2005)",
+      "A Clockwork Orange (1971)",
+      "Blade Runner (1982)",
+      "Kill Bill: Vol. 1 (2003)",
+      "Oblivion (2013)",
+      "Suspiria (1977)",
+      "Tenebre (1982)",
+      "Faa yeung nin wa (2000)",
+      "Jurassic Park (1993)"
+    ],
+    "n_gt": 14,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"The Iron Giant (1999)\",\n      \"year\": 1999,\n      \"reason\": \"A deeply emotional story of friendship, sacrifice, and finding your place in the world.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Spirit: Stallion of the Cimarron (2002)\",\n      \"year\": 2002,\n      \"reason\": \"A moving, music-driven adventure about freedom, resilience, and awe.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Brother Bear (2003)\",\n      \"year\": 2003,\n      \"reason\": \"An emotional coming-of-age journey with strong nature imagery and spiritual resonance.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Bambi (1942)\",\n      \"year\": 1942,\n      \"reason\": \"A classic, highly affecting tale of loss, growth, and the cycle of life.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The Secret of NIMH (1982)\",\n      \"year\": 1982,\n      \"reason\": \"A richly emotional animated adventure with danger, wonder, and heartfelt stakes.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"The Road to El Dorado (2000)\",\n      \"year\": 2000,\n      \"reason\": \"A spirited, warm adventure with humor, music, and an uplifting emotional core.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"The Prince of Egypt (1998)\",\n      \"year\": 1998,\n      \"reason\": \"A powerful, visually grand story with intense emotion and memorable music.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Robinson Crusoe on Mars (1964)\",\n      \"year\": 1964,\n      \"reason\": \"A solitary survival tale with wonder, melancholy, and a strong sense of discovery.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"The Black Stallion (1979)\",\n      \"year\": 1979,\n      \"reason\": \"A beautifully emotional bond between human and animal, told with visual poetry.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Finding Nemo (2003)\",\n      \"year\": 2003,\n      \"reason\": \"An adventure built on love, loss, and emotional payoff with broad appeal.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Iron Giant (1999)",
+        "year": 1999,
+        "reason": "A deeply emotional story of friendship, sacrifice, and finding your place in the world.",
+        "aligned_title": "The Iron Giant (1999)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Spirit: Stallion of the Cimarron (2002)",
+        "year": 2002,
+        "reason": "A moving, music-driven adventure about freedom, resilience, and awe.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Brother Bear (2003)",
+        "year": 2003,
+        "reason": "An emotional coming-of-age journey with strong nature imagery and spiritual resonance.",
+        "aligned_title": "Brother Bear (2003)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Bambi (1942)",
+        "year": 1942,
+        "reason": "A classic, highly affecting tale of loss, growth, and the cycle of life.",
+        "aligned_title": "Bambi (1942)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Secret of NIMH (1982)",
+        "year": 1982,
+        "reason": "A richly emotional animated adventure with danger, wonder, and heartfelt stakes.",
+        "aligned_title": "The Secret of NIMH (1982)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "The Road to El Dorado (2000)",
+        "year": 2000,
+        "reason": "A spirited, warm adventure with humor, music, and an uplifting emotional core.",
+        "aligned_title": "The Road to El Dorado (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Prince of Egypt (1998)",
+        "year": 1998,
+        "reason": "A powerful, visually grand story with intense emotion and memorable music.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Robinson Crusoe on Mars (1964)",
+        "year": 1964,
+        "reason": "A solitary survival tale with wonder, melancholy, and a strong sense of discovery.",
+        "aligned_title": "Robinson Crusoe on Mars (1964)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "The Black Stallion (1979)",
+        "year": 1979,
+        "reason": "A beautifully emotional bond between human and animal, told with visual poetry.",
+        "aligned_title": "The Black Stallion (1979)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Finding Nemo (2003)",
+        "year": 2003,
+        "reason": "An adventure built on love, loss, and emotional payoff with broad appeal.",
+        "aligned_title": "Finding Nemo (2003)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2255,
+      "completion_tokens": 544,
+      "total_tokens": 2799
+    }
+  },
+  {
+    "sample_idx": 3,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include \"Children of Men\" (2006) and \"V for Vendetta\" (2005). I appreciate dystopian flicks that explore thought-provoking and challenging themes within a future world.",
+    "ground_truth": [
+      "Gattaca (1997)",
+      "La jetée (1962)",
+      "Twelve Monkeys (1995)",
+      "Kôkaku Kidôtai (1995)",
+      "Mad Max (1979)",
+      "Mad Max Beyond Thunderdome (1985)",
+      "Brazil (1985)",
+      "Equilibrium (2002)",
+      "The Island (2005)",
+      "RoboCop (1987)",
+      "RoboCop 2 (1990)",
+      "RoboCop 3 (1993)",
+      "Strange Days (1995)",
+      "Serenity (2005)",
+      "Code 46 (2003)",
+      "The 6th Day (2000)"
+    ],
+    "n_gt": 16,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Brazil (1985)\",\"year\":1985,\"reason\":\"A nightmarish bureaucratic future turns dystopia into a sharp, imaginative critique of authoritarian systems and individual powerlessness.\"},{\"rank\":2,\"title\":\"Gattaca (1997)\",\"year\":1997,\"reason\":\"Its elegant future world uses genetic control to explore freedom, class, and human worth in a deeply thought-provoking way.\"},{\"rank\":3,\"title\":\"Blade Runner (1982)\",\"year\":1982,\"reason\":\"This melancholic sci-fi classic examines identity, memory, and humanity within a decaying dystopian metropolis.\"},{\"rank\":4,\"title\":\"Dark City (1998)\",\"year\":1998,\"reason\":\"A paranoid, reality-bending cityscape delivers the same kind of oppressive future-world questioning that makes dystopian cinema so compelling.\"},{\"rank\":5,\"title\":\"1984 (1984)\",\"year\":1984,\"reason\":\"One of the purest cinematic visions of total surveillance and ideological control, perfect if you want challenging dystopian themes.\"},{\"rank\":6,\"title\":\"Snowpiercer (2013)\",\"year\":2013,\"reason\":\"Its closed-system future society turns class conflict and revolution into a gripping, allegorical dystopian thriller.\"},{\"rank\":7,\"title\":\"Equilibrium (2002)\",\"year\":2002,\"reason\":\"This stylish authoritarian future explores emotional suppression and resistance in a way that should resonate with your love of rebellion-focused dystopias.\"},{\"rank\":8,\"title\":\"A Clockwork Orange (1971)\",\"year\":1971,\"reason\":\"Kubrick's provocative classic confronts state control, violence, and free will with a confrontational dystopian edge.\"},{\"rank\":9,\"title\":\"The Thirteenth Floor (1999)\",\"year\":1999,\"reason\":\"Though more reality-bending than openly political, its simulated future anxieties and existential questions fit your taste for challenging speculative worlds.\"},{\"rank\":10,\"title\":\"THX 1138 (1971)\",\"year\":1971,\"reason\":\"A cold, minimalist future of sedation and conformity offers a stark, cerebral take on dystopian dehumanization.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Brazil (1985)",
+        "year": 1985,
+        "reason": "A nightmarish bureaucratic future turns dystopia into a sharp, imaginative critique of authoritarian systems and individual powerlessness.",
+        "aligned_title": "Brazil (1985)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Gattaca (1997)",
+        "year": 1997,
+        "reason": "Its elegant future world uses genetic control to explore freedom, class, and human worth in a deeply thought-provoking way.",
+        "aligned_title": "Gattaca (1997)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Blade Runner (1982)",
+        "year": 1982,
+        "reason": "This melancholic sci-fi classic examines identity, memory, and humanity within a decaying dystopian metropolis.",
+        "aligned_title": "Blade Runner (1982)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Dark City (1998)",
+        "year": 1998,
+        "reason": "A paranoid, reality-bending cityscape delivers the same kind of oppressive future-world questioning that makes dystopian cinema so compelling.",
+        "aligned_title": "Dark City (1998)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "1984 (1984)",
+        "year": 1984,
+        "reason": "One of the purest cinematic visions of total surveillance and ideological control, perfect if you want challenging dystopian themes.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Snowpiercer (2013)",
+        "year": 2013,
+        "reason": "Its closed-system future society turns class conflict and revolution into a gripping, allegorical dystopian thriller.",
+        "aligned_title": "Snowpiercer (2013)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Equilibrium (2002)",
+        "year": 2002,
+        "reason": "This stylish authoritarian future explores emotional suppression and resistance in a way that should resonate with your love of rebellion-focused dystopias.",
+        "aligned_title": "Equilibrium (2002)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "A Clockwork Orange (1971)",
+        "year": 1971,
+        "reason": "Kubrick's provocative classic confronts state control, violence, and free will with a confrontational dystopian edge.",
+        "aligned_title": "A Clockwork Orange (1971)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "The Thirteenth Floor (1999)",
+        "year": 1999,
+        "reason": "Though more reality-bending than openly political, its simulated future anxieties and existential questions fit your taste for challenging speculative worlds.",
+        "aligned_title": "The Thirteenth Floor (1999)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "THX 1138 (1971)",
+        "year": 1971,
+        "reason": "A cold, minimalist future of sedation and conformity offers a stark, cerebral take on dystopian dehumanization.",
+        "aligned_title": "THX 1138 (1971)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0625,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.125,
+      "ndcg@5": 0.5531,
+      "precision@10": 0.3,
+      "recall@10": 0.1875,
+      "ndcg@10": 0.4323
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2201,
+      "completion_tokens": 459,
+      "total_tokens": 2660
+    }
+  },
+  {
+    "sample_idx": 4,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Inglourious Basterds (2009) and Nightcrawler (2014). I appreciate films that create intense scenes filled with tension.",
+    "ground_truth": [
+      "No Country for Old Men (2007)",
+      "There Will Be Blood (2007)",
+      "Non-Stop (2014)",
+      "Oculus (2013)",
+      "Se7en (1995)",
+      "Zodiac (2007)",
+      "Funny Games (1997)",
+      "Funny Games (2007)",
+      "Glengarry Glen Ross (1992)",
+      "Fargo (1996)",
+      "Training Day (2001)",
+      "Oldeuboi (2003)",
+      "Collateral (2004)",
+      "Blue Ruin (2013)",
+      "Il buono, il brutto, il cattivo (1966)"
+    ],
+    "n_gt": 15,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"No Country for Old Men (2007)\",\"year\":2007,\"reason\":\"Its cat-and-mouse structure generates relentless dread through meticulously staged scenes where violence feels imminent at every moment.\"},{\"rank\":2,\"title\":\"Zodiac (2007)\",\"year\":2007,\"reason\":\"Fincher builds suffocating tension from obsession, procedural detail, and the fear that danger is always just offscreen.\"},{\"rank\":3,\"title\":\"Heat (1995)\",\"year\":1995,\"reason\":\"It delivers masterfully sustained tension through criminal professionalism, surveillance, and explosive confrontations between driven men.\"},{\"rank\":4,\"title\":\"Blue Ruin (2013)\",\"year\":2013,\"reason\":\"This stripped-down revenge thriller creates nerve-shredding suspense by making every impulsive act feel terrifyingly irreversible.\"},{\"rank\":5,\"title\":\"Sicario (2015)\",\"year\":2015,\"reason\":\"Its escalating atmosphere of uncertainty and menace turns each operation into a high-wire exercise in controlled panic.\"},{\"rank\":6,\"title\":\"The Chaser (2008)\",\"year\":2008,\"reason\":\"This Korean thriller is brutally effective at sustaining urgency as a desperate man races through increasingly unbearable situations.\"},{\"rank\":7,\"title\":\"Prisoners (2013)\",\"year\":2013,\"reason\":\"It traps you in a morally corrosive nightmare where every revelation intensifies the pressure rather than relieving it.\"},{\"rank\":8,\"title\":\"Sorcerer (1977)\",\"year\":1977,\"reason\":\"Few films sustain physical and psychological tension so purely, with set pieces built around unbearable risk and attrition.\"},{\"rank\":9,\"title\":\"Collateral (2004)\",\"year\":2004,\"reason\":\"Its nocturnal urban momentum and uneasy killer-hostage dynamic create scene-by-scene tension with elegant precision.\"},{\"rank\":10,\"title\":\"Uncut Gems (2019)\",\"year\":2019,\"reason\":\"It weaponizes momentum, bad decisions, and claustrophobic escalation to create a nearly continuous state of anxious intensity.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "No Country for Old Men (2007)",
+        "year": 2007,
+        "reason": "Its cat-and-mouse structure generates relentless dread through meticulously staged scenes where violence feels imminent at every moment.",
+        "aligned_title": "No Country for Old Men (2007)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Zodiac (2007)",
+        "year": 2007,
+        "reason": "Fincher builds suffocating tension from obsession, procedural detail, and the fear that danger is always just offscreen.",
+        "aligned_title": "Zodiac (2007)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Heat (1995)",
+        "year": 1995,
+        "reason": "It delivers masterfully sustained tension through criminal professionalism, surveillance, and explosive confrontations between driven men.",
+        "aligned_title": "Heat (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Blue Ruin (2013)",
+        "year": 2013,
+        "reason": "This stripped-down revenge thriller creates nerve-shredding suspense by making every impulsive act feel terrifyingly irreversible.",
+        "aligned_title": "Blue Ruin (2013)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 5,
+        "title": "Sicario (2015)",
+        "year": 2015,
+        "reason": "Its escalating atmosphere of uncertainty and menace turns each operation into a high-wire exercise in controlled panic.",
+        "aligned_title": "Sicario (2015)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "The Chaser (2008)",
+        "year": 2008,
+        "reason": "This Korean thriller is brutally effective at sustaining urgency as a desperate man races through increasingly unbearable situations.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Prisoners (2013)",
+        "year": 2013,
+        "reason": "It traps you in a morally corrosive nightmare where every revelation intensifies the pressure rather than relieving it.",
+        "aligned_title": "Prisoners (2013)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Sorcerer (1977)",
+        "year": 1977,
+        "reason": "Few films sustain physical and psychological tension so purely, with set pieces built around unbearable risk and attrition.",
+        "aligned_title": "Sorcerer (1977)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Collateral (2004)",
+        "year": 2004,
+        "reason": "Its nocturnal urban momentum and uneasy killer-hostage dynamic create scene-by-scene tension with elegant precision.",
+        "aligned_title": "Collateral (2004)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 10,
+        "title": "Uncut Gems (2019)",
+        "year": 2019,
+        "reason": "It weaponizes momentum, bad decisions, and claustrophobic escalation to create a nearly continuous state of anxious intensity.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0667,
+      "ndcg@1": 1.0,
+      "precision@5": 0.6,
+      "recall@5": 0.2,
+      "ndcg@5": 0.6992,
+      "precision@10": 0.4,
+      "recall@10": 0.2667,
+      "ndcg@10": 0.52
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2211,
+      "completion_tokens": 438,
+      "total_tokens": 2649
+    }
+  },
+  {
+    "sample_idx": 5,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Wayne's World (1992), Dazed and Confused (1993), The School of Rock (2003), and Tenacious D in The Pick of Destiny (2006). I have a strong appreciation for films that celebrate rock and roll culture, heavy metal music, and the lifestyles of rockers and metalheads.",
+    "ground_truth": [
+      "This Is Spinal Tap (1984)",
+      "Almost Famous (2000)",
+      "Detroit Rock City (1999)",
+      "Heavy Metal 2000 (2000)",
+      "Heavy Metal (1981)",
+      "Woodstock (1970)",
+      "The Doors (1991)",
+      "Airheads (1994)",
+      "The Crow (1994)",
+      "PCU (1994)",
+      "SLC Punk! (1998)",
+      "Metallica: Some Kind of Monster (2004)",
+      "Rock Star (2001)",
+      "Empire Records (1995)",
+      "Streets of Fire (1984)"
+    ],
+    "n_gt": 15,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"This Is Spinal Tap (1984)\",\n      \"year\": 1984,\n      \"reason\": \"The definitive rock mockumentary lovingly satirizes heavy metal excess while fully celebrating the ridiculous glory of lifer musicians.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Detroit Rock City (1999)\",\n      \"year\": 1999,\n      \"reason\": \"Its teen misadventure energy and obsessive KISS fandom make it a perfect fit for someone who loves rowdy rock-and-roll coming-of-age chaos.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Airheads (1994)\",\n      \"year\": 1994,\n      \"reason\": \"This scrappy underdog comedy captures the desperation, stupidity, and sincere passion of broke metalheads chasing one big break.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Heavy Metal Parking Lot (1986)\",\n      \"year\": 1986,\n      \"reason\": \"This cult snapshot of Judas Priest fans is pure unfiltered metalhead lifestyle energy in all its hilarious and affectionate authenticity.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Almost Famous (2000)\",\n      \"year\": 2000,\n      \"reason\": \"Though warmer and more wistful than metal-centric comedies, it beautifully romanticizes the communal intoxication of living inside rock culture.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Hesher (2010)\",\n      \"year\": 2010,\n      \"reason\": \"Its anarchic metalhead antihero channels the destructive, liberating outsider spirit that makes heavy music culture feel like a way of life.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"SLC Punk! (1998)\",\n      \"year\": 1998,\n      \"reason\": \"Not metal specifically, but its loud subcultural devotion and anti-establishment attitude should resonate if you enjoy films about music scenes as identity.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Anvil! The Story of Anvil (2008)\",\n      \"year\": 2008,\n      \"reason\": \"This funny, moving portrait of aging metal lifers honors the persistence, brotherhood, and absurd commitment at the heart of heavy metal culture.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Decline of Western Civilization Part II: The Metal Years (1988)\",\n      \"year\": 1988,\n      \"reason\": \"It dives straight into the dreams, vanity, decadence, and sincerity of late-80s metal scenes with exactly the lifestyle focus you asked for.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Trick or Treat (1986)\",\n      \"year\": 1986,\n      \"reason\": \"This gleefully goofy horror entry is steeped in 80s heavy metal iconography and should scratch the itch for movies that revel in metal culture.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "This Is Spinal Tap (1984)",
+        "year": 1984,
+        "reason": "The definitive rock mockumentary lovingly satirizes heavy metal excess while fully celebrating the ridiculous glory of lifer musicians.",
+        "aligned_title": "This Is Spinal Tap (1984)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Detroit Rock City (1999)",
+        "year": 1999,
+        "reason": "Its teen misadventure energy and obsessive KISS fandom make it a perfect fit for someone who loves rowdy rock-and-roll coming-of-age chaos.",
+        "aligned_title": "Detroit Rock City (1999)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Airheads (1994)",
+        "year": 1994,
+        "reason": "This scrappy underdog comedy captures the desperation, stupidity, and sincere passion of broke metalheads chasing one big break.",
+        "aligned_title": "Airheads (1994)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Heavy Metal Parking Lot (1986)",
+        "year": 1986,
+        "reason": "This cult snapshot of Judas Priest fans is pure unfiltered metalhead lifestyle energy in all its hilarious and affectionate authenticity.",
+        "aligned_title": "Heavy Metal Parking Lot (1986) (V)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Almost Famous (2000)",
+        "year": 2000,
+        "reason": "Though warmer and more wistful than metal-centric comedies, it beautifully romanticizes the communal intoxication of living inside rock culture.",
+        "aligned_title": "Almost Famous (2000)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "Hesher (2010)",
+        "year": 2010,
+        "reason": "Its anarchic metalhead antihero channels the destructive, liberating outsider spirit that makes heavy music culture feel like a way of life.",
+        "aligned_title": "Hesher (2010)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "SLC Punk! (1998)",
+        "year": 1998,
+        "reason": "Not metal specifically, but its loud subcultural devotion and anti-establishment attitude should resonate if you enjoy films about music scenes as identity.",
+        "aligned_title": "SLC Punk! (1998)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "Anvil! The Story of Anvil (2008)",
+        "year": 2008,
+        "reason": "This funny, moving portrait of aging metal lifers honors the persistence, brotherhood, and absurd commitment at the heart of heavy metal culture.",
+        "aligned_title": "Anvil: The Story of Anvil (2008)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Decline of Western Civilization Part II: The Metal Years (1988)",
+        "year": 1988,
+        "reason": "It dives straight into the dreams, vanity, decadence, and sincerity of late-80s metal scenes with exactly the lifestyle focus you asked for.",
+        "aligned_title": "The Decline of Western Civilization Part II: The Metal Years (1988)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Trick or Treat (1986)",
+        "year": 1986,
+        "reason": "This gleefully goofy horror entry is steeped in 80s heavy metal iconography and should scratch the itch for movies that revel in metal culture.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0667,
+      "ndcg@1": 1.0,
+      "precision@5": 0.8,
+      "recall@5": 0.2667,
+      "ndcg@5": 0.8539,
+      "precision@10": 0.5,
+      "recall@10": 0.3333,
+      "ndcg@10": 0.6275
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 661,
+      "total_tokens": 2883
+    }
+  },
+  {
+    "sample_idx": 6,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Trainspotting (1996) and Lock, Stock and Two Smoking Barrels (1998). I appreciate films that capture the essence of gritty urban life and feature intriguing characters and narratives that challenge societal norms.",
+    "ground_truth": [
+      "Reservoir Dogs (1992)",
+      "The Usual Suspects (1995)",
+      "Pulp Fiction (1994)",
+      "Jackie Brown (1997)"
+    ],
+    "n_gt": 4,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Snatch (2000)\",\n      \"year\": 2000,\n      \"reason\": \"It delivers the same crackling criminal energy and colorful lowlife ensemble you seem to want from gritty, anti-establishment urban cinema.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"La Haine (1995)\",\n      \"year\": 1995,\n      \"reason\": \"Few films capture urban alienation, social rage, and marginalized young men pushing against a hostile system as powerfully as this.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Nil by Mouth (1997)\",\n      \"year\": 1997,\n      \"reason\": \"Its raw street-level realism and damaged, unforgettable characters make it an ideal match for your interest in unvarnished urban life.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Sexy Beast (2000)\",\n      \"year\": 2000,\n      \"reason\": \"It pairs sharp British criminal dialogue with volatile outsider characters who refuse to fit neatly into social expectations.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"City of God (2002)\",\n      \"year\": 2002,\n      \"reason\": \"This is a propulsive, character-rich plunge into brutal urban survival where social norms collapse under poverty and violence.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Drugstore Cowboy (1989)\",\n      \"year\": 1989,\n      \"reason\": \"Like Trainspotting, it turns addiction and petty criminality into a vivid countercultural portrait of people living outside respectable society.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"A Prophet (2009)\",\n      \"year\": 2009,\n      \"reason\": \"Its rise-through-the-underworld narrative offers the same fascination with street intelligence, survival, and morally compromised urban systems.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Dead Man's Shoes (2004)\",\n      \"year\": 2004,\n      \"reason\": \"This grim British revenge drama channels the same rough-edged atmosphere and deeply unsettling social undercurrent you seem drawn to.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Menace II Society (1993)\",\n      \"year\": 1993,\n      \"reason\": \"It is a hard, unsentimental look at city life and trapped youth, driven by characters shaped by a world that has failed them.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Do the Right Thing (1989)\",\n      \"year\": 1989,\n      \"reason\": \"Its vibrant neighborhood texture and direct challenge to social power structures make it a superb fit for your taste in norm-defying urban stories.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Snatch (2000)",
+        "year": 2000,
+        "reason": "It delivers the same crackling criminal energy and colorful lowlife ensemble you seem to want from gritty, anti-establishment urban cinema.",
+        "aligned_title": "Snatch (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "La Haine (1995)",
+        "year": 1995,
+        "reason": "Few films capture urban alienation, social rage, and marginalized young men pushing against a hostile system as powerfully as this.",
+        "aligned_title": "La haine (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Nil by Mouth (1997)",
+        "year": 1997,
+        "reason": "Its raw street-level realism and damaged, unforgettable characters make it an ideal match for your interest in unvarnished urban life.",
+        "aligned_title": "Nil by Mouth (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Sexy Beast (2000)",
+        "year": 2000,
+        "reason": "It pairs sharp British criminal dialogue with volatile outsider characters who refuse to fit neatly into social expectations.",
+        "aligned_title": "Sexy Beast (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "City of God (2002)",
+        "year": 2002,
+        "reason": "This is a propulsive, character-rich plunge into brutal urban survival where social norms collapse under poverty and violence.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Drugstore Cowboy (1989)",
+        "year": 1989,
+        "reason": "Like Trainspotting, it turns addiction and petty criminality into a vivid countercultural portrait of people living outside respectable society.",
+        "aligned_title": "Drugstore Cowboy (1989)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "A Prophet (2009)",
+        "year": 2009,
+        "reason": "Its rise-through-the-underworld narrative offers the same fascination with street intelligence, survival, and morally compromised urban systems.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Dead Man's Shoes (2004)",
+        "year": 2004,
+        "reason": "This grim British revenge drama channels the same rough-edged atmosphere and deeply unsettling social undercurrent you seem drawn to.",
+        "aligned_title": "Dead Man's Shoes (2004)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Menace II Society (1993)",
+        "year": 1993,
+        "reason": "It is a hard, unsentimental look at city life and trapped youth, driven by characters shaped by a world that has failed them.",
+        "aligned_title": "Menace II Society (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Do the Right Thing (1989)",
+        "year": 1989,
+        "reason": "Its vibrant neighborhood texture and direct challenge to social power structures make it a superb fit for your taste in norm-defying urban stories.",
+        "aligned_title": "Do the Right Thing (1989)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2203,
+      "completion_tokens": 618,
+      "total_tokens": 2821
+    }
+  },
+  {
+    "sample_idx": 7,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Alice in Wonderland (1951), Eraserhead (1977), and Alice in Wonderland (2010/I). I am drawn to films that explore surrealism, dadaism, and absurdism.",
+    "ground_truth": [
+      "La montaña sagrada (1973)",
+      "8½ (1963)",
+      "L'âge d'or (1930)",
+      "El Ángel Exterminador (1962)"
+    ],
+    "n_gt": 4,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Brazil (1985)\",\n      \"year\": 1985,\n      \"reason\": \"A bureaucratic nightmare turned absurdist fantasy, it channels dream-logic, dark whimsy, and surreal visual invention.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"The Discreet Charm of the Bourgeoisie (1972)\",\n      \"year\": 1972,\n      \"reason\": \"Buñuel turns social ritual into a looping absurdist dream, perfect for a taste for surrealism with sly comic menace.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Fantastic Planet (1973)\",\n      \"year\": 1973,\n      \"reason\": \"Its strange animated world feels like a political fairy tale filtered through surrealist and dadaist imagery.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"House (1977)\",\n      \"year\": 1977,\n      \"reason\": \"This cult fever dream embraces playful nonsense, nightmare whimsy, and wild visual absurdity in a way that fits your taste exactly.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The Holy Mountain (1973)\",\n      \"year\": 1973,\n      \"reason\": \"An avalanche of symbolic, provocative, and bizarre imagery, it is one of cinema's purest expressions of surrealist excess.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Valerie and Her Week of Wonders (1970)\",\n      \"year\": 1970,\n      \"reason\": \"This uncanny fairy-tale coming-of-age film blends dream imagery, erotic strangeness, and storybook surrealism.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Last Year at Marienbad (1961)\",\n      \"year\": 1961,\n      \"reason\": \"Its dislocated time, haunting repetition, and elegant unreality make it a quintessential art-film exploration of surreal perception.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"The Exterminating Angel (1962)\",\n      \"year\": 1962,\n      \"reason\": \"A simple premise becomes a razor-sharp absurdist trap, turning polite society into delirious surreal theater.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Tetsuo: The Iron Man (1989)\",\n      \"year\": 1989,\n      \"reason\": \"If you respond to Eraserhead's industrial nightmare energy, this is an even more feral plunge into body-horror surrealism.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"The Trial (1962)\",\n      \"year\": 1962,\n      \"reason\": \"Kafka's logic becomes cinematic absurdism here, immersing you in a hostile maze of dreamlike paranoia and black humor.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Brazil (1985)",
+        "year": 1985,
+        "reason": "A bureaucratic nightmare turned absurdist fantasy, it channels dream-logic, dark whimsy, and surreal visual invention.",
+        "aligned_title": "Brazil (1985)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "The Discreet Charm of the Bourgeoisie (1972)",
+        "year": 1972,
+        "reason": "Buñuel turns social ritual into a looping absurdist dream, perfect for a taste for surrealism with sly comic menace.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Fantastic Planet (1973)",
+        "year": 1973,
+        "reason": "Its strange animated world feels like a political fairy tale filtered through surrealist and dadaist imagery.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "House (1977)",
+        "year": 1977,
+        "reason": "This cult fever dream embraces playful nonsense, nightmare whimsy, and wild visual absurdity in a way that fits your taste exactly.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Holy Mountain (1973)",
+        "year": 1973,
+        "reason": "An avalanche of symbolic, provocative, and bizarre imagery, it is one of cinema's purest expressions of surrealist excess.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Valerie and Her Week of Wonders (1970)",
+        "year": 1970,
+        "reason": "This uncanny fairy-tale coming-of-age film blends dream imagery, erotic strangeness, and storybook surrealism.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Last Year at Marienbad (1961)",
+        "year": 1961,
+        "reason": "Its dislocated time, haunting repetition, and elegant unreality make it a quintessential art-film exploration of surreal perception.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "The Exterminating Angel (1962)",
+        "year": 1962,
+        "reason": "A simple premise becomes a razor-sharp absurdist trap, turning polite society into delirious surreal theater.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Tetsuo: The Iron Man (1989)",
+        "year": 1989,
+        "reason": "If you respond to Eraserhead's industrial nightmare energy, this is an even more feral plunge into body-horror surrealism.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "The Trial (1962)",
+        "year": 1962,
+        "reason": "Kafka's logic becomes cinematic absurdism here, immersing you in a hostile maze of dreamlike paranoia and black humor.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2220,
+      "completion_tokens": 626,
+      "total_tokens": 2846
+    }
+  },
+  {
+    "sample_idx": 8,
+    "query": "I want some recommendations of movies. One of my favorite movies is Jackie Brown (1997). I enjoy films directed by Quentin Tarantino.",
+    "ground_truth": [
+      "Pulp Fiction (1994)",
+      "Get Shorty (1995)",
+      "Touchez pas au grisbi (1954)",
+      "Le cercle rouge (1970)",
+      "The Friends of Eddie Coyle (1973)",
+      "Reservoir Dogs (1992)",
+      "Django (1966)",
+      "From Dusk Till Dawn (1996)"
+    ],
+    "n_gt": 8,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Out of Sight (1998)\",\n      \"year\": 1998,\n      \"reason\": \"It shares Jackie Brown's adult cool, flirtatious criminality, and relaxed confidence in letting charismatic dialogue and character chemistry drive the ride.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Get Shorty (1995)\",\n      \"year\": 1995,\n      \"reason\": \"This gives you witty crime-world banter, savvy genre play, and the kind of laid-back underworld charm that Tarantino fans usually love.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"The Long Goodbye (1973)\",\n      \"year\": 1973,\n      \"reason\": \"Its shaggy noir attitude and effortlessly cool detective drift should click if you enjoy Jackie Brown's mellow but deeply stylish pacing.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"True Romance (1993)\",\n      \"year\": 1993,\n      \"reason\": \"Written by Tarantino, it delivers the pop-cultural dialogue, sudden violence, and romantic outlaw energy that speak directly to your taste.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Bound (1996)\",\n      \"year\": 1996,\n      \"reason\": \"Its smart criminal plotting, tense reversals, and sleek pulp attitude make it a strong match for someone drawn to Tarantino-adjacent crime cinema.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"The Friends of Eddie Coyle (1973)\",\n      \"year\": 1973,\n      \"reason\": \"If what you love in Jackie Brown is mature, unglamorous crime with richly observed low-level operators, this is a perfect fit.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Sexy Beast (2000)\",\n      \"year\": 2000,\n      \"reason\": \"It offers sharply written gangster tension, vivid personalities, and a stylized menace that should satisfy your appetite for memorable crime talk.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Miller's Crossing (1990)\",\n      \"year\": 1990,\n      \"reason\": \"Its intricate betrayals, razor-edged dialogue, and coolly controlled violence align well with the criminal worlds Tarantino loves to evoke.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"A Better Tomorrow (1986)\",\n      \"year\": 1986,\n      \"reason\": \"This heroic-bloodshed classic channels the balletic violence, loyalty, and mythic cool that influenced Tarantino's own sensibility.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"The Killing (1956)\",\n      \"year\": 1956,\n      \"reason\": \"Its tightly wound heist structure and crisp underworld fatalism make it an essential precursor to the smart, character-heavy crime films you seem to want.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Out of Sight (1998)",
+        "year": 1998,
+        "reason": "It shares Jackie Brown's adult cool, flirtatious criminality, and relaxed confidence in letting charismatic dialogue and character chemistry drive the ride.",
+        "aligned_title": "Out of Sight (1998)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Get Shorty (1995)",
+        "year": 1995,
+        "reason": "This gives you witty crime-world banter, savvy genre play, and the kind of laid-back underworld charm that Tarantino fans usually love.",
+        "aligned_title": "Get Shorty (1995)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "The Long Goodbye (1973)",
+        "year": 1973,
+        "reason": "Its shaggy noir attitude and effortlessly cool detective drift should click if you enjoy Jackie Brown's mellow but deeply stylish pacing.",
+        "aligned_title": "The Long Goodbye (1973)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "True Romance (1993)",
+        "year": 1993,
+        "reason": "Written by Tarantino, it delivers the pop-cultural dialogue, sudden violence, and romantic outlaw energy that speak directly to your taste.",
+        "aligned_title": "True Romance (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Bound (1996)",
+        "year": 1996,
+        "reason": "Its smart criminal plotting, tense reversals, and sleek pulp attitude make it a strong match for someone drawn to Tarantino-adjacent crime cinema.",
+        "aligned_title": "Bound (1996)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "The Friends of Eddie Coyle (1973)",
+        "year": 1973,
+        "reason": "If what you love in Jackie Brown is mature, unglamorous crime with richly observed low-level operators, this is a perfect fit.",
+        "aligned_title": "The Friends of Eddie Coyle (1973)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 7,
+        "title": "Sexy Beast (2000)",
+        "year": 2000,
+        "reason": "It offers sharply written gangster tension, vivid personalities, and a stylized menace that should satisfy your appetite for memorable crime talk.",
+        "aligned_title": "Sexy Beast (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Miller's Crossing (1990)",
+        "year": 1990,
+        "reason": "Its intricate betrayals, razor-edged dialogue, and coolly controlled violence align well with the criminal worlds Tarantino loves to evoke.",
+        "aligned_title": "Miller's Crossing (1990)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "A Better Tomorrow (1986)",
+        "year": 1986,
+        "reason": "This heroic-bloodshed classic channels the balletic violence, loyalty, and mythic cool that influenced Tarantino's own sensibility.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "The Killing (1956)",
+        "year": 1956,
+        "reason": "Its tightly wound heist structure and crisp underworld fatalism make it an essential precursor to the smart, character-heavy crime films you seem to want.",
+        "aligned_title": "The Killing (1956)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.125,
+      "ndcg@5": 0.214,
+      "precision@10": 0.2,
+      "recall@10": 0.25,
+      "ndcg@10": 0.2497
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2192,
+      "completion_tokens": 647,
+      "total_tokens": 2839
+    }
+  },
+  {
+    "sample_idx": 9,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Superbad (2007), 21 Jump Street (2012), and 22 Jump Street (2014). I have a fondness for comedies that revolve around school experiences, capturing the humor and chaos of teenage life.",
+    "ground_truth": [
+      "Ferris Bueller's Day Off (1986)",
+      "Dazed and Confused (1993)",
+      "Clueless (1995)",
+      "Napoleon Dynamite (2004)",
+      "Mean Girls (2004)",
+      "Three O'Clock High (1987)",
+      "10 Things I Hate About You (1999)",
+      "Accepted (2006)",
+      "Charlie Bartlett (2007)",
+      "Billy Madison (1995)",
+      "Old School (2003)",
+      "Heathers (1988)",
+      "Easy A (2010)",
+      "Fast Times at Ridgemont High (1982)",
+      "American Pie (1999)",
+      "Detroit Rock City (1999)",
+      "Back to School (1986)",
+      "Not Another Teen Movie (2001)",
+      "Sixteen Candles (1984)",
+      "The Breakfast Club (1985)",
+      "Teen Wolf (1985)",
+      "Can't Hardly Wait (1998)",
+      "The School of Rock (2003)",
+      "Animal House (1978)",
+      "Better Off Dead... (1985)"
+    ],
+    "n_gt": 25,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Booksmart (2019)\",\"year\":2019,\"reason\":\"A sharp, chaotic one-night teen comedy that captures the same fast, raunchy, affectionate school-energy you like in Superbad.\"},{\"rank\":2,\"title\":\"Dazed and Confused (1993)\",\"year\":1993,\"reason\":\"Its loose, hilarious portrait of teens drifting through school-adjacent mayhem delivers the ensemble hangout chaos you're after.\"},{\"rank\":3,\"title\":\"Fast Times at Ridgemont High (1982)\",\"year\":1982,\"reason\":\"One of the essential high-school comedies, balancing adolescent stupidity, awkwardness, and social comedy with enduring charm.\"},{\"rank\":4,\"title\":\"Can't Hardly Wait (1998)\",\"year\":1998,\"reason\":\"This party-night teen ensemble comedy thrives on crushes, insecurity, and end-of-school madness in exactly the spirit you described.\"},{\"rank\":5,\"title\":\"Easy A (2010)\",\"year\":2010,\"reason\":\"A witty, modern school comedy with a charismatic teen lead and plenty of rumor-fueled social chaos.\"},{\"rank\":6,\"title\":\"Ferris Bueller's Day Off (1986)\",\"year\":1986,\"reason\":\"It turns skipping school into pure comic rebellion, celebrating teenage mischief with infectious energy.\"},{\"rank\":7,\"title\":\"Clueless (1995)\",\"year\":1995,\"reason\":\"A bright, endlessly funny high-school comedy that nails teenage social dynamics without losing its warm, playful tone.\"},{\"rank\":8,\"title\":\"Project X (2012)\",\"year\":2012,\"reason\":\"If you enjoy escalating youthful anarchy, this delivers an outrageous teen-chaos spectacle built around reckless school-age energy.\"},{\"rank\":9,\"title\":\"Mean Girls (2004)\",\"year\":2004,\"reason\":\"Its razor-sharp take on high-school tribes and adolescent humiliation makes school life feel both absurd and hilariously recognizable.\"},{\"rank\":10,\"title\":\"10 Things I Hate About You (1999)\",\"year\":1999,\"reason\":\"A breezy, funny teen-school romance-comedy that captures youthful attitude, awkwardness, and social games with real charm.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Booksmart (2019)",
+        "year": 2019,
+        "reason": "A sharp, chaotic one-night teen comedy that captures the same fast, raunchy, affectionate school-energy you like in Superbad.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Dazed and Confused (1993)",
+        "year": 1993,
+        "reason": "Its loose, hilarious portrait of teens drifting through school-adjacent mayhem delivers the ensemble hangout chaos you're after.",
+        "aligned_title": "Dazed and Confused (1993)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Fast Times at Ridgemont High (1982)",
+        "year": 1982,
+        "reason": "One of the essential high-school comedies, balancing adolescent stupidity, awkwardness, and social comedy with enduring charm.",
+        "aligned_title": "Fast Times at Ridgemont High (1982)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Can't Hardly Wait (1998)",
+        "year": 1998,
+        "reason": "This party-night teen ensemble comedy thrives on crushes, insecurity, and end-of-school madness in exactly the spirit you described.",
+        "aligned_title": "Can't Hardly Wait (1998)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 5,
+        "title": "Easy A (2010)",
+        "year": 2010,
+        "reason": "A witty, modern school comedy with a charismatic teen lead and plenty of rumor-fueled social chaos.",
+        "aligned_title": "Easy A (2010)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "Ferris Bueller's Day Off (1986)",
+        "year": 1986,
+        "reason": "It turns skipping school into pure comic rebellion, celebrating teenage mischief with infectious energy.",
+        "aligned_title": "Ferris Bueller's Day Off (1986)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 7,
+        "title": "Clueless (1995)",
+        "year": 1995,
+        "reason": "A bright, endlessly funny high-school comedy that nails teenage social dynamics without losing its warm, playful tone.",
+        "aligned_title": "Clueless (1995)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "Project X (2012)",
+        "year": 2012,
+        "reason": "If you enjoy escalating youthful anarchy, this delivers an outrageous teen-chaos spectacle built around reckless school-age energy.",
+        "aligned_title": "Project X (2012)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Mean Girls (2004)",
+        "year": 2004,
+        "reason": "Its razor-sharp take on high-school tribes and adolescent humiliation makes school life feel both absurd and hilariously recognizable.",
+        "aligned_title": "Mean Girls (2004)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 10,
+        "title": "10 Things I Hate About You (1999)",
+        "year": 1999,
+        "reason": "A breezy, funny teen-school romance-comedy that captures youthful attitude, awkwardness, and social games with real charm.",
+        "aligned_title": "10 Things I Hate About You (1999)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.8,
+      "recall@5": 0.16,
+      "ndcg@5": 0.6608,
+      "precision@10": 0.8,
+      "recall@10": 0.32,
+      "ndcg@10": 0.7105
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 468,
+      "total_tokens": 2690
+    }
+  },
+  {
+    "sample_idx": 10,
+    "query": "I want some recommendations of movies. One of my favorite movies is Guardians of the Galaxy (2014). I enjoy movies that are fun, uplifting, funny, and upbeat.",
+    "ground_truth": [
+      "Idiocracy (2006)",
+      "Along Came Polly (2004)",
+      "Tenacious D in The Pick of Destiny (2006)",
+      "The Switch (2010)",
+      "Happy-Go-Lucky (2008)",
+      "Robot & Frank (2012)",
+      "The School of Rock (2003)",
+      "A Knight's Tale (2001)",
+      "Bill & Ted's Excellent Adventure (1989)",
+      "Billy Madison (1995)",
+      "Serenity (2005)",
+      "In Bruges (2008)",
+      "Super (2010)",
+      "Intouchables (2011)",
+      "The Jerk (1979)",
+      "Midnight Run (1988)",
+      "My Cousin Vinny (1992)",
+      "Groundhog Day (1993)",
+      "The Ref (1994)",
+      "Jerry Maguire (1996)",
+      "Swingers (1996)",
+      "Zero Effect (1998)",
+      "The Terminal (2004)",
+      "Snatch (2000)",
+      "What We Do in the Shadows (2014)",
+      "Uncle Buck (1989)",
+      "The Iron Giant (1999)",
+      "The Guard (2011)",
+      "The Way Way Back (2013)",
+      "The Truman Show (1998)",
+      "Inside I'm Dancing (2004)",
+      "A Long Way Down (2014)",
+      "Begin Again (2013)",
+      "The Road Within (2014)",
+      "The Grand Budapest Hotel (2014)"
+    ],
+    "n_gt": 35,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Thor: Ragnarok (2017)\",\"year\":2017,\"reason\":\"It delivers the same breezy cosmic comedy, lovable team chemistry, and colorful upbeat energy that make fun-first superhero adventures so satisfying.\"},{\"rank\":2,\"title\":\"Back to the Future (1985)\",\"year\":1985,\"reason\":\"Its infectious momentum, humor, and crowd-pleasing sense of adventure make it a perfect uplift pick.\"},{\"rank\":3,\"title\":\"The Fifth Element (1997)\",\"year\":1997,\"reason\":\"This is a wildly entertaining space romp with bright visuals, big personality, and a playful tone throughout.\"},{\"rank\":4,\"title\":\"Galaxy Quest (1999)\",\"year\":1999,\"reason\":\"It is funny, warm, and exuberant, turning sci-fi adventure into a genuinely joyful ensemble comedy.\"},{\"rank\":5,\"title\":\"Men in Black (1997)\",\"year\":1997,\"reason\":\"Its slick humor, light touch, and charismatic buddy dynamic make it an easy upbeat watch.\"},{\"rank\":6,\"title\":\"Spider-Man: Into the Spider-Verse (2018)\",\"year\":2018,\"reason\":\"It combines exhilarating action, heart, and a jubilant spirit that feels consistently energizing and fun.\"},{\"rank\":7,\"title\":\"Big Trouble in Little China (1986)\",\"year\":1986,\"reason\":\"This cult favorite has a goofy adventurous charm and fast-moving comic energy that keeps everything playful.\"},{\"rank\":8,\"title\":\"School of Rock (2003)\",\"year\":2003,\"reason\":\"Its underdog warmth, high spirits, and contagious comic enthusiasm make it especially feel-good.\"},{\"rank\":9,\"title\":\"A Knight's Tale (2001)\",\"year\":2001,\"reason\":\"It is cheerful, funny, and sincerely uplifting, with a likable hero and an irreverent adventure vibe.\"},{\"rank\":10,\"title\":\"Pirates of the Caribbean: The Curse of the Black Pearl (2003)\",\"year\":2003,\"reason\":\"It offers swashbuckling fun, sharp humor, and a buoyant sense of spectacle without getting too heavy.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Thor: Ragnarok (2017)",
+        "year": 2017,
+        "reason": "It delivers the same breezy cosmic comedy, lovable team chemistry, and colorful upbeat energy that make fun-first superhero adventures so satisfying.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Back to the Future (1985)",
+        "year": 1985,
+        "reason": "Its infectious momentum, humor, and crowd-pleasing sense of adventure make it a perfect uplift pick.",
+        "aligned_title": "Back to the Future (1985)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "The Fifth Element (1997)",
+        "year": 1997,
+        "reason": "This is a wildly entertaining space romp with bright visuals, big personality, and a playful tone throughout.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Galaxy Quest (1999)",
+        "year": 1999,
+        "reason": "It is funny, warm, and exuberant, turning sci-fi adventure into a genuinely joyful ensemble comedy.",
+        "aligned_title": "Galaxy Quest (1999)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Men in Black (1997)",
+        "year": 1997,
+        "reason": "Its slick humor, light touch, and charismatic buddy dynamic make it an easy upbeat watch.",
+        "aligned_title": "Men in Black (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Spider-Man: Into the Spider-Verse (2018)",
+        "year": 2018,
+        "reason": "It combines exhilarating action, heart, and a jubilant spirit that feels consistently energizing and fun.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Big Trouble in Little China (1986)",
+        "year": 1986,
+        "reason": "This cult favorite has a goofy adventurous charm and fast-moving comic energy that keeps everything playful.",
+        "aligned_title": "Big Trouble in Little China (1986)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "School of Rock (2003)",
+        "year": 2003,
+        "reason": "Its underdog warmth, high spirits, and contagious comic enthusiasm make it especially feel-good.",
+        "aligned_title": "The School of Rock (2003)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 9,
+        "title": "A Knight's Tale (2001)",
+        "year": 2001,
+        "reason": "It is cheerful, funny, and sincerely uplifting, with a likable hero and an irreverent adventure vibe.",
+        "aligned_title": "A Knight's Tale (2001)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 10,
+        "title": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+        "year": 2003,
+        "reason": "It offers swashbuckling fun, sharp humor, and a buoyant sense of spectacle without getting too heavy.",
+        "aligned_title": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.2,
+      "recall@10": 0.0571,
+      "ndcg@10": 0.1357
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2187,
+      "completion_tokens": 455,
+      "total_tokens": 2642
+    }
+  },
+  {
+    "sample_idx": 11,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Zodiac (2007) and The Prestige (2006). I appreciate the amazing cinematography in these films, and I admire the work of directors Christopher Nolan and David Fincher.",
+    "ground_truth": [
+      "Perfume: The Story of a Murderer (2006)",
+      "The New World (2005)",
+      "Leviathan (1989)",
+      "Vozvrashchenie (2003)",
+      "Barry Lyndon (1975)",
+      "Faa yeung nin wa (2000)",
+      "Badlands (1973)",
+      "Apocalypse Now (1979)",
+      "Cashback (2006)",
+      "Children of Men (2006)",
+      "Oldeuboi (2003)",
+      "Salinui chueok (2003)"
+    ],
+    "n_gt": 12,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Se7en (1995)\",\n      \"year\": 1995,\n      \"reason\": \"If you love Zodiac's procedural dread and Fincher's exacting visual control, this delivers a similarly meticulous descent into obsession and darkness.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Memento (2000)\",\n      \"year\": 2000,\n      \"reason\": \"This is Nolan at his most formally ingenious, pairing a fractured narrative with the kind of intellectual puzzle-box intensity that makes The Prestige so satisfying.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Prisoners (2013)\",\n      \"year\": 2013,\n      \"reason\": \"Its grim investigative momentum, moral ambiguity, and stunning cinematography make it a strong match for the tension and craft you admire in Zodiac.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"The Game (1997)\",\n      \"year\": 1997,\n      \"reason\": \"Fincher turns paranoia into spectacle here, creating a sleek and destabilizing mystery that should appeal if you enjoy elegant misdirection and controlled unease.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Memories of Murder (2003)\",\n      \"year\": 2003,\n      \"reason\": \"This masterful serial-killer investigation shares Zodiac's obsession with dead ends, human fallibility, and the haunting weight of unresolved pursuit.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Insomnia (2002)\",\n      \"year\": 2002,\n      \"reason\": \"A less flashy but highly atmospheric Nolan thriller, it trades in procedural psychology, moral erosion, and stark visual precision.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Shutter Island (2010)\",\n      \"year\": 2010,\n      \"reason\": \"Its elaborate mystery structure, oppressive mood, and gorgeously controlled visual design align well with your taste for cerebral, atmospheric thrillers.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"The Girl with the Dragon Tattoo (2011)\",\n      \"year\": 2011,\n      \"reason\": \"Fincher's cold, razor-sharp craftsmanship and the film's investigative intensity make it a natural fit for someone drawn to Zodiac's mood and precision.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"L.A. Confidential (1997)\",\n      \"year\": 1997,\n      \"reason\": \"This offers a beautifully shot, intricately plotted investigation with layered revelations and a polished intelligence that echoes both of your reference favorites.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Dark City (1998)\",\n      \"year\": 1998,\n      \"reason\": \"For the illusion, design, and reality-bending intrigue side of The Prestige, this stylish neo-noir sci-fi puzzle is an excellent deeper-cut match.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Se7en (1995)",
+        "year": 1995,
+        "reason": "If you love Zodiac's procedural dread and Fincher's exacting visual control, this delivers a similarly meticulous descent into obsession and darkness.",
+        "aligned_title": "Se7en (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Memento (2000)",
+        "year": 2000,
+        "reason": "This is Nolan at his most formally ingenious, pairing a fractured narrative with the kind of intellectual puzzle-box intensity that makes The Prestige so satisfying.",
+        "aligned_title": "Memento (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Prisoners (2013)",
+        "year": 2013,
+        "reason": "Its grim investigative momentum, moral ambiguity, and stunning cinematography make it a strong match for the tension and craft you admire in Zodiac.",
+        "aligned_title": "Prisoners (2013)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "The Game (1997)",
+        "year": 1997,
+        "reason": "Fincher turns paranoia into spectacle here, creating a sleek and destabilizing mystery that should appeal if you enjoy elegant misdirection and controlled unease.",
+        "aligned_title": "The Game (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Memories of Murder (2003)",
+        "year": 2003,
+        "reason": "This masterful serial-killer investigation shares Zodiac's obsession with dead ends, human fallibility, and the haunting weight of unresolved pursuit.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Insomnia (2002)",
+        "year": 2002,
+        "reason": "A less flashy but highly atmospheric Nolan thriller, it trades in procedural psychology, moral erosion, and stark visual precision.",
+        "aligned_title": "Insomnia (2002)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Shutter Island (2010)",
+        "year": 2010,
+        "reason": "Its elaborate mystery structure, oppressive mood, and gorgeously controlled visual design align well with your taste for cerebral, atmospheric thrillers.",
+        "aligned_title": "Shutter Island (2010)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "The Girl with the Dragon Tattoo (2011)",
+        "year": 2011,
+        "reason": "Fincher's cold, razor-sharp craftsmanship and the film's investigative intensity make it a natural fit for someone drawn to Zodiac's mood and precision.",
+        "aligned_title": "The Girl with the Dragon Tattoo (2011)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "L.A. Confidential (1997)",
+        "year": 1997,
+        "reason": "This offers a beautifully shot, intricately plotted investigation with layered revelations and a polished intelligence that echoes both of your reference favorites.",
+        "aligned_title": "L.A. Confidential (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Dark City (1998)",
+        "year": 1998,
+        "reason": "For the illusion, design, and reality-bending intrigue side of The Prestige, this stylish neo-noir sci-fi puzzle is an excellent deeper-cut match.",
+        "aligned_title": "Dark City (1998)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2187,
+      "completion_tokens": 648,
+      "total_tokens": 2835
+    }
+  },
+  {
+    "sample_idx": 12,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include The Prestige (2006), The Man from Earth (2007), and Shutter Island (2010). I appreciate films that are confusing yet interesting, often delving into the supernatural. The Mystery genre particularly captivates me.",
+    "ground_truth": [
+      "The Gift (2000)",
+      "The Perfect Host (2010)",
+      "Memento (2000)",
+      "A Scanner Darkly (2006)",
+      "The Game (1997)",
+      "The Machinist (2004)",
+      "Stay (2005)",
+      "Lucky Number Slevin (2006)",
+      "Primer (2004)",
+      "Identity (2003)",
+      "The Usual Suspects (1995)",
+      "Chinatown (1974)",
+      "The Sixth Sense (1999)"
+    ],
+    "n_gt": 13,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"The Others (2001)\",\"year\":2001,\"reason\":\"A beautifully controlled supernatural mystery that keeps you disoriented in the best way until its revelatory final turn.\"},{\"rank\":2,\"title\":\"The Sixth Sense (1999)\",\"year\":1999,\"reason\":\"It blends emotional seriousness with ghostly mystery and a puzzle-box structure that rewards your taste for confusion with payoff.\"},{\"rank\":3,\"title\":\"Jacob's Ladder (1990)\",\"year\":1990,\"reason\":\"This is a haunting descent into fractured perception where the supernatural and psychological remain grippingly entangled.\"},{\"rank\":4,\"title\":\"Donnie Darko (2001)\",\"year\":2001,\"reason\":\"Its eerie mystery, unstable reality, and metaphysical undertow make it ideal if you enjoy strange stories that invite interpretation.\"},{\"rank\":5,\"title\":\"The Orphanage (2007)\",\"year\":2007,\"reason\":\"A deeply atmospheric ghost mystery that slowly transforms emotional loss into something uncanny and compelling.\"},{\"rank\":6,\"title\":\"Angel Heart (1987)\",\"year\":1987,\"reason\":\"This is a dark noir mystery with occult overtones and a steadily deepening sense of dread and revelation.\"},{\"rank\":7,\"title\":\"The Thirteenth Floor (1999)\",\"year\":1999,\"reason\":\"If you like intellectually slippery mysteries, this reality-bending puzzle offers a strong blend of confusion, suspense, and discovery.\"},{\"rank\":8,\"title\":\"Session 9 (2001)\",\"year\":2001,\"reason\":\"Its creeping ambiguity and psychological unease create the kind of unsettling mystery that stays fascinating as it unfolds.\"},{\"rank\":9,\"title\":\"The Changeling (1980)\",\"year\":1980,\"reason\":\"A classic supernatural mystery built on investigation, atmosphere, and a chilling sense of hidden truth.\"},{\"rank\":10,\"title\":\"Identity (2003)\",\"year\":2003,\"reason\":\"It delivers a tightly constructed mystery full of shifting perceptions and escalating uncertainty that should appeal to your love of twisty narratives.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Others (2001)",
+        "year": 2001,
+        "reason": "A beautifully controlled supernatural mystery that keeps you disoriented in the best way until its revelatory final turn.",
+        "aligned_title": "The Others (2001)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "The Sixth Sense (1999)",
+        "year": 1999,
+        "reason": "It blends emotional seriousness with ghostly mystery and a puzzle-box structure that rewards your taste for confusion with payoff.",
+        "aligned_title": "The Sixth Sense (1999)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Jacob's Ladder (1990)",
+        "year": 1990,
+        "reason": "This is a haunting descent into fractured perception where the supernatural and psychological remain grippingly entangled.",
+        "aligned_title": "Jacob's Ladder (1990/I)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Donnie Darko (2001)",
+        "year": 2001,
+        "reason": "Its eerie mystery, unstable reality, and metaphysical undertow make it ideal if you enjoy strange stories that invite interpretation.",
+        "aligned_title": "Donnie Darko (2001)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Orphanage (2007)",
+        "year": 2007,
+        "reason": "A deeply atmospheric ghost mystery that slowly transforms emotional loss into something uncanny and compelling.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Angel Heart (1987)",
+        "year": 1987,
+        "reason": "This is a dark noir mystery with occult overtones and a steadily deepening sense of dread and revelation.",
+        "aligned_title": "Angel Heart (1987)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Thirteenth Floor (1999)",
+        "year": 1999,
+        "reason": "If you like intellectually slippery mysteries, this reality-bending puzzle offers a strong blend of confusion, suspense, and discovery.",
+        "aligned_title": "The Thirteenth Floor (1999)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Session 9 (2001)",
+        "year": 2001,
+        "reason": "Its creeping ambiguity and psychological unease create the kind of unsettling mystery that stays fascinating as it unfolds.",
+        "aligned_title": "Session 9 (2001)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "The Changeling (1980)",
+        "year": 1980,
+        "reason": "A classic supernatural mystery built on investigation, atmosphere, and a chilling sense of hidden truth.",
+        "aligned_title": "The Changeling (1980)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Identity (2003)",
+        "year": 2003,
+        "reason": "It delivers a tightly constructed mystery full of shifting perceptions and escalating uncertainty that should appeal to your love of twisty narratives.",
+        "aligned_title": "Identity (2003)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.0769,
+      "ndcg@5": 0.214,
+      "precision@10": 0.2,
+      "recall@10": 0.1538,
+      "ndcg@10": 0.2025
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2207,
+      "completion_tokens": 440,
+      "total_tokens": 2647
+    }
+  },
+  {
+    "sample_idx": 13,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include \"Per qualche dollaro in più\" (1965). I appreciate films that evoke strong emotions and enjoy a blend of Comedy, Drama, and Horror genres.",
+    "ground_truth": [],
+    "n_gt": 0,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"An American Werewolf in London (1981)\",\"year\":1981,\"reason\":\"A brilliant mix of horror, comedy, and melancholy that delivers strong feeling while balancing shocks with character-driven warmth.\"},{\"rank\":2,\"title\":\"Delicatessen (1991)\",\"year\":1991,\"reason\":\"Its macabre humor, romantic sadness, and grotesque worldbuilding make it a rich comedy-drama-horror hybrid.\"},{\"rank\":3,\"title\":\"The Return of the Living Dead (1985)\",\"year\":1985,\"reason\":\"It turns punk energy, outrageous comedy, and real dread into an emotionally charged cult horror ride.\"},{\"rank\":4,\"title\":\"Evil Dead II (1987)\",\"year\":1987,\"reason\":\"This is one of cinema's great horror-comedies, using manic inventiveness to produce both laughter and visceral intensity.\"},{\"rank\":5,\"title\":\"The Cremator (1969)\",\"year\":1969,\"reason\":\"A darkly funny and deeply unsettling descent into madness that should appeal if you like emotionally potent genre cinema with bite.\"},{\"rank\":6,\"title\":\"Braindead (1992)\",\"year\":1992,\"reason\":\"Its gleeful collision of slapstick comedy, family melodrama, and extreme horror makes it wildly emotional in an outrageous register.\"},{\"rank\":7,\"title\":\"The Quiet Family (1998)\",\"year\":1998,\"reason\":\"This offbeat Korean gem fuses deadpan comedy, mounting dread, and family drama into a sharply entertaining tonal blend.\"},{\"rank\":8,\"title\":\"Young Frankenstein (1974)\",\"year\":1974,\"reason\":\"Though lighter on horror than some others here, it lovingly blends classic monster atmosphere with warm, exuberant comedy.\"},{\"rank\":9,\"title\":\"A Tale of Two Sisters (2003)\",\"year\":2003,\"reason\":\"It leans more dramatic and tragic, but its emotional force and eerie gothic horror create a haunting, powerful experience.\"},{\"rank\":10,\"title\":\"The Host (2006)\",\"year\":2006,\"reason\":\"Bong Joon-ho's monster film is funny, frightening, and deeply humane, making it an ideal match for your taste in emotionally vivid genre blends.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "An American Werewolf in London (1981)",
+        "year": 1981,
+        "reason": "A brilliant mix of horror, comedy, and melancholy that delivers strong feeling while balancing shocks with character-driven warmth.",
+        "aligned_title": "An American Werewolf in London (1981)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Delicatessen (1991)",
+        "year": 1991,
+        "reason": "Its macabre humor, romantic sadness, and grotesque worldbuilding make it a rich comedy-drama-horror hybrid.",
+        "aligned_title": "Delicatessen (1991)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "The Return of the Living Dead (1985)",
+        "year": 1985,
+        "reason": "It turns punk energy, outrageous comedy, and real dread into an emotionally charged cult horror ride.",
+        "aligned_title": "The Return of the Living Dead (1985)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Evil Dead II (1987)",
+        "year": 1987,
+        "reason": "This is one of cinema's great horror-comedies, using manic inventiveness to produce both laughter and visceral intensity.",
+        "aligned_title": "Evil Dead II (1987)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Cremator (1969)",
+        "year": 1969,
+        "reason": "A darkly funny and deeply unsettling descent into madness that should appeal if you like emotionally potent genre cinema with bite.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Braindead (1992)",
+        "year": 1992,
+        "reason": "Its gleeful collision of slapstick comedy, family melodrama, and extreme horror makes it wildly emotional in an outrageous register.",
+        "aligned_title": "Braindead (1992)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Quiet Family (1998)",
+        "year": 1998,
+        "reason": "This offbeat Korean gem fuses deadpan comedy, mounting dread, and family drama into a sharply entertaining tonal blend.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Young Frankenstein (1974)",
+        "year": 1974,
+        "reason": "Though lighter on horror than some others here, it lovingly blends classic monster atmosphere with warm, exuberant comedy.",
+        "aligned_title": "Young Frankenstein (1974)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "A Tale of Two Sisters (2003)",
+        "year": 2003,
+        "reason": "It leans more dramatic and tragic, but its emotional force and eerie gothic horror create a haunting, powerful experience.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "The Host (2006)",
+        "year": 2006,
+        "reason": "Bong Joon-ho's monster film is funny, frightening, and deeply humane, making it an ideal match for your taste in emotionally vivid genre blends.",
+        "aligned_title": "The Hoax (2006)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2249,
+      "completion_tokens": 474,
+      "total_tokens": 2723
+    }
+  },
+  {
+    "sample_idx": 14,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include \"Shaun of the Dead\" (2004), \"Hot Fuzz\" (2007), and \"Scott Pilgrim vs. the World\" (2010). I appreciate a comedic style that is both crazy and funny, particularly in the Comedy genre.",
+    "ground_truth": [
+      "Shaun of the Dead (2004)",
+      "Hot Fuzz (2007)",
+      "Four Lions (2010)",
+      "The Jerk (1979)",
+      "The Ref (1994)",
+      "Superbad (2007)",
+      "Zombieland (2009)",
+      "Black Dynamite (2009)",
+      "The Other Guys (2010)",
+      "Death at a Funeral (2007)",
+      "Six Shooter (2004)",
+      "In Bruges (2008)"
+    ],
+    "n_gt": 12,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": null,
+    "parse_status": "failed",
+    "n_recommended": 0,
+    "recommendations": [],
+    "metrics": {},
+    "extra": null,
+    "token_usage": null
+  },
+  {
+    "sample_idx": 15,
+    "query": "I want some recommendations of movies. One of my favorite movies is The Man from Earth (2007). I enjoy thought-provoking stories that challenge the mind and delve into philosophical themes.",
+    "ground_truth": [
+      "Primer (2004)",
+      "Oldeuboi (2003)",
+      "Eternal Sunshine of the Spotless Mind (2004)",
+      "Dancer in the Dark (2000)",
+      "Requiem for a Dream (2000)",
+      "My Dinner with Andre (1981)"
+    ],
+    "n_gt": 6,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Waking Life (2001)\",\"year\":2001,\"reason\":\"A drifting, conversation-driven meditation on free will, consciousness, and reality that directly serves your appetite for mind-expanding philosophical cinema.\"},{\"rank\":2,\"title\":\"My Dinner with Andre (1981)\",\"year\":1981,\"reason\":\"Like The Man from Earth, it turns sustained dialogue into a deeply engaging exploration of existence, society, and how to live.\"},{\"rank\":3,\"title\":\"Dark City (1998)\",\"year\":1998,\"reason\":\"Its noir science-fiction mystery probes identity, memory, and constructed reality in a way that is both cerebral and engrossing.\"},{\"rank\":4,\"title\":\"Stalker (1979)\",\"year\":1979,\"reason\":\"Tarkovsky transforms a simple journey into a profound inquiry into faith, desire, and the limits of human understanding.\"},{\"rank\":5,\"title\":\"The Fountain (2006)\",\"year\":2006,\"reason\":\"This emotionally charged philosophical sci-fi drama wrestles with mortality, love, and transcendence across time and imagination.\"},{\"rank\":6,\"title\":\"Solaris (1972)\",\"year\":1972,\"reason\":\"A haunting encounter with the unknown becomes a reflective study of memory, grief, and what it means to be human.\"},{\"rank\":7,\"title\":\"Synecdoche, New York (2008)\",\"year\":2008,\"reason\":\"Its intricate structure and existential ambition create a challenging but rewarding meditation on consciousness, art, and death.\"},{\"rank\":8,\"title\":\"The Seventh Seal (1957)\",\"year\":1957,\"reason\":\"Bergman delivers a stark, accessible philosophical classic about death, doubt, and the search for meaning.\"},{\"rank\":9,\"title\":\"Primer (2004)\",\"year\":2004,\"reason\":\"This ultra-intelligent time-travel puzzle trusts you to think hard about causality, identity, and the consequences of knowledge.\"},{\"rank\":10,\"title\":\"Annihilation (2018)\",\"year\":2018,\"reason\":\"Beneath its sci-fi surface lies a rich, unsettling reflection on self-destruction, transformation, and the instability of identity.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Waking Life (2001)",
+        "year": 2001,
+        "reason": "A drifting, conversation-driven meditation on free will, consciousness, and reality that directly serves your appetite for mind-expanding philosophical cinema.",
+        "aligned_title": "Waking Life (2001)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "My Dinner with Andre (1981)",
+        "year": 1981,
+        "reason": "Like The Man from Earth, it turns sustained dialogue into a deeply engaging exploration of existence, society, and how to live.",
+        "aligned_title": "My Dinner with Andre (1981)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Dark City (1998)",
+        "year": 1998,
+        "reason": "Its noir science-fiction mystery probes identity, memory, and constructed reality in a way that is both cerebral and engrossing.",
+        "aligned_title": "Dark City (1998)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Stalker (1979)",
+        "year": 1979,
+        "reason": "Tarkovsky transforms a simple journey into a profound inquiry into faith, desire, and the limits of human understanding.",
+        "aligned_title": "Stalker (1979)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Fountain (2006)",
+        "year": 2006,
+        "reason": "This emotionally charged philosophical sci-fi drama wrestles with mortality, love, and transcendence across time and imagination.",
+        "aligned_title": "The Fountain (2006)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Solaris (1972)",
+        "year": 1972,
+        "reason": "A haunting encounter with the unknown becomes a reflective study of memory, grief, and what it means to be human.",
+        "aligned_title": "Solyaris (1972)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Synecdoche, New York (2008)",
+        "year": 2008,
+        "reason": "Its intricate structure and existential ambition create a challenging but rewarding meditation on consciousness, art, and death.",
+        "aligned_title": "Synecdoche, New York (2008)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "The Seventh Seal (1957)",
+        "year": 1957,
+        "reason": "Bergman delivers a stark, accessible philosophical classic about death, doubt, and the search for meaning.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Primer (2004)",
+        "year": 2004,
+        "reason": "This ultra-intelligent time-travel puzzle trusts you to think hard about causality, identity, and the consequences of knowledge.",
+        "aligned_title": "Primer (2004)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 10,
+        "title": "Annihilation (2018)",
+        "year": 2018,
+        "reason": "Beneath its sci-fi surface lies a rich, unsettling reflection on self-destruction, transformation, and the instability of identity.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.1667,
+      "ndcg@5": 0.214,
+      "precision@10": 0.2,
+      "recall@10": 0.3333,
+      "ndcg@10": 0.282
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2205,
+      "completion_tokens": 465,
+      "total_tokens": 2670
+    }
+  },
+  {
+    "sample_idx": 16,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include *A Clockwork Orange* (1971) and *Full Metal Jacket* (1987). I appreciate the filmmaking style of Stanley Kubrick, particularly for his compelling performances and the thematic depth in his works.",
+    "ground_truth": [
+      "A Clockwork Orange (1971)",
+      "Taxi Driver (1976)",
+      "Apocalypse Now (1979)",
+      "Platoon (1986)",
+      "The Manchurian Candidate (1962)",
+      "Seven Days in May (1964)",
+      "Seconds (1966)",
+      "O Lucky Man! (1973)",
+      "The Warriors (1979)",
+      "If.... (1968)",
+      "The King of Comedy (1982)",
+      "RoboCop (1987)"
+    ],
+    "n_gt": 12,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Apocalypse Now (1979)\",\"year\":1979,\"reason\":\"Its hallucinatory war descent matches Kubrick-like thematic ambition, formal control, and unforgettable performances under extreme pressure.\"},{\"rank\":2,\"title\":\"Come and See (1985)\",\"year\":1985,\"reason\":\"This is a devastating anti-war masterpiece whose immersive intensity and moral seriousness should resonate if you value Kubrick's brutal depth.\"},{\"rank\":3,\"title\":\"Paths of Glory (1957)\",\"year\":1957,\"reason\":\"Kubrick's own searing military drama offers the same cold precision, powerful performances, and indictment of institutional violence you admire.\"},{\"rank\":4,\"title\":\"The Deer Hunter (1978)\",\"year\":1978,\"reason\":\"Its psychologically bruising look at war and masculinity delivers the kind of performance-driven thematic weight that connects strongly to Full Metal Jacket.\"},{\"rank\":5,\"title\":\"Taxi Driver (1976)\",\"year\":1976,\"reason\":\"Like A Clockwork Orange, it centers on an alienated, disturbing protagonist while using rigorous style to probe social decay and moral collapse.\"},{\"rank\":6,\"title\":\"There Will Be Blood (2007)\",\"year\":2007,\"reason\":\"Its monumental direction and ferocious lead performance embody the same fusion of cinematic command and dark human inquiry found in Kubrick at his best.\"},{\"rank\":7,\"title\":\"The Killing (1956)\",\"year\":1956,\"reason\":\"This early Kubrick noir showcases his exacting visual intelligence and icy understanding of human weakness in a tightly wound crime structure.\"},{\"rank\":8,\"title\":\"Das Boot (1981)\",\"year\":1981,\"reason\":\"Its claustrophobic military realism and focus on men ground down by systems echo the dehumanizing force that makes Full Metal Jacket so gripping.\"},{\"rank\":9,\"title\":\"Ran (1985)\",\"year\":1985,\"reason\":\"Kurosawa's grand tragic vision pairs formal mastery with a bleak view of power and destruction that should satisfy your taste for thematic richness.\"},{\"rank\":10,\"title\":\"Brazil (1985)\",\"year\":1985,\"reason\":\"Its dystopian satire, controlled visual design, and savage critique of institutions make it a strong companion to Kubrick's darker, more ironic work.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Apocalypse Now (1979)",
+        "year": 1979,
+        "reason": "Its hallucinatory war descent matches Kubrick-like thematic ambition, formal control, and unforgettable performances under extreme pressure.",
+        "aligned_title": "Apocalypse Now (1979)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Come and See (1985)",
+        "year": 1985,
+        "reason": "This is a devastating anti-war masterpiece whose immersive intensity and moral seriousness should resonate if you value Kubrick's brutal depth.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Paths of Glory (1957)",
+        "year": 1957,
+        "reason": "Kubrick's own searing military drama offers the same cold precision, powerful performances, and indictment of institutional violence you admire.",
+        "aligned_title": "Paths of Glory (1957)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "The Deer Hunter (1978)",
+        "year": 1978,
+        "reason": "Its psychologically bruising look at war and masculinity delivers the kind of performance-driven thematic weight that connects strongly to Full Metal Jacket.",
+        "aligned_title": "The Deer Hunter (1978)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Taxi Driver (1976)",
+        "year": 1976,
+        "reason": "Like A Clockwork Orange, it centers on an alienated, disturbing protagonist while using rigorous style to probe social decay and moral collapse.",
+        "aligned_title": "Taxi Driver (1976)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "There Will Be Blood (2007)",
+        "year": 2007,
+        "reason": "Its monumental direction and ferocious lead performance embody the same fusion of cinematic command and dark human inquiry found in Kubrick at his best.",
+        "aligned_title": "There Will Be Blood (2007)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Killing (1956)",
+        "year": 1956,
+        "reason": "This early Kubrick noir showcases his exacting visual intelligence and icy understanding of human weakness in a tightly wound crime structure.",
+        "aligned_title": "The Killing (1956)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Das Boot (1981)",
+        "year": 1981,
+        "reason": "Its claustrophobic military realism and focus on men ground down by systems echo the dehumanizing force that makes Full Metal Jacket so gripping.",
+        "aligned_title": "Das Boot (1981)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Ran (1985)",
+        "year": 1985,
+        "reason": "Kurosawa's grand tragic vision pairs formal mastery with a bleak view of power and destruction that should satisfy your taste for thematic richness.",
+        "aligned_title": "Ran (1985)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Brazil (1985)",
+        "year": 1985,
+        "reason": "Its dystopian satire, controlled visual design, and savage critique of institutions make it a strong companion to Kubrick's darker, more ironic work.",
+        "aligned_title": "Brazil (1985)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0833,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.1667,
+      "ndcg@5": 0.4704,
+      "precision@10": 0.2,
+      "recall@10": 0.1667,
+      "ndcg@10": 0.3052
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2218,
+      "completion_tokens": 484,
+      "total_tokens": 2702
+    }
+  },
+  {
+    "sample_idx": 17,
+    "query": "I want some recommendations of movies. One of my favorite movies is The Godfather (1972). I enjoy films that delve into themes of the mafia and the mob.",
+    "ground_truth": [],
+    "n_gt": 0,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Goodfellas (1990)\",\n      \"year\": 1990,\n      \"reason\": \"A kinetic, intoxicating rise-and-fall mob saga that captures the allure, ritual, and brutal instability of organized crime.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Once Upon a Time in America (1984)\",\n      \"year\": 1984,\n      \"reason\": \"This epic criminal memory piece offers the same tragic grandeur and generational sweep that make mafia stories feel mythic.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Donnie Brasco (1997)\",\n      \"year\": 1997,\n      \"reason\": \"Its intimate focus on loyalty, betrayal, and the human cost of mob life gives you a more personal but equally immersive underworld drama.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"A Bronx Tale (1993)\",\n      \"year\": 1993,\n      \"reason\": \"It explores the seductive pull of neighborhood mob power through a coming-of-age lens steeped in old-world codes and family tension.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Casino (1995)\",\n      \"year\": 1995,\n      \"reason\": \"A lavish, corrosive portrait of organized crime as empire-building, where greed and control gradually rot everything from within.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Road to Perdition (2002)\",\n      \"year\": 2002,\n      \"reason\": \"This somber, beautifully crafted gangster drama emphasizes dynasty, fathers and sons, and the fatal weight of criminal inheritance.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"The Untouchables (1987)\",\n      \"year\": 1987,\n      \"reason\": \"If you enjoy mob mythmaking, this stylish Prohibition-era crime film delivers iconic gangland menace on an operatic scale.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Miller's Crossing (1990)\",\n      \"year\": 1990,\n      \"reason\": \"A cerebral and richly atmospheric mob film, it leans into shifting loyalties, underworld politics, and the codes that govern gangster worlds.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Eastern Promises (2007)\",\n      \"year\": 2007,\n      \"reason\": \"Though centered on the Russian mafia, it offers the same fascination with secret hierarchies, ritual, and violence beneath respectable surfaces.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Scarface (1983)\",\n      \"year\": 1983,\n      \"reason\": \"For a more explosive and excess-driven angle on organized crime, it delivers a classic outsider-to-kingpin trajectory with operatic intensity.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Goodfellas (1990)",
+        "year": 1990,
+        "reason": "A kinetic, intoxicating rise-and-fall mob saga that captures the allure, ritual, and brutal instability of organized crime.",
+        "aligned_title": "Goodfellas (1990)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Once Upon a Time in America (1984)",
+        "year": 1984,
+        "reason": "This epic criminal memory piece offers the same tragic grandeur and generational sweep that make mafia stories feel mythic.",
+        "aligned_title": "Once Upon a Time in America (1984)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Donnie Brasco (1997)",
+        "year": 1997,
+        "reason": "Its intimate focus on loyalty, betrayal, and the human cost of mob life gives you a more personal but equally immersive underworld drama.",
+        "aligned_title": "Donnie Brasco (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "A Bronx Tale (1993)",
+        "year": 1993,
+        "reason": "It explores the seductive pull of neighborhood mob power through a coming-of-age lens steeped in old-world codes and family tension.",
+        "aligned_title": "A Bronx Tale (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Casino (1995)",
+        "year": 1995,
+        "reason": "A lavish, corrosive portrait of organized crime as empire-building, where greed and control gradually rot everything from within.",
+        "aligned_title": "Casino (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Road to Perdition (2002)",
+        "year": 2002,
+        "reason": "This somber, beautifully crafted gangster drama emphasizes dynasty, fathers and sons, and the fatal weight of criminal inheritance.",
+        "aligned_title": "Road to Perdition (2002)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Untouchables (1987)",
+        "year": 1987,
+        "reason": "If you enjoy mob mythmaking, this stylish Prohibition-era crime film delivers iconic gangland menace on an operatic scale.",
+        "aligned_title": "The Untouchables (1987)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Miller's Crossing (1990)",
+        "year": 1990,
+        "reason": "A cerebral and richly atmospheric mob film, it leans into shifting loyalties, underworld politics, and the codes that govern gangster worlds.",
+        "aligned_title": "Miller's Crossing (1990)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Eastern Promises (2007)",
+        "year": 2007,
+        "reason": "Though centered on the Russian mafia, it offers the same fascination with secret hierarchies, ritual, and violence beneath respectable surfaces.",
+        "aligned_title": "Eastern Promises (2007)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Scarface (1983)",
+        "year": 1983,
+        "reason": "For a more explosive and excess-driven angle on organized crime, it delivers a classic outsider-to-kingpin trajectory with operatic intensity.",
+        "aligned_title": "Scarface (1983)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2219,
+      "completion_tokens": 629,
+      "total_tokens": 2848
+    }
+  },
+  {
+    "sample_idx": 18,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Trainspotting (1996) and Only Lovers Left Alive (2013). I appreciate arthouse and independent cinema, often drawn to films that break conventional norms and explore deeper themes. I tend to avoid movies that are kooky or happy-go-lucky, preferring those with a more introspective tone.",
+    "ground_truth": [
+      "Warrior (2011)",
+      "Platoon (1986)",
+      "Ghost Dog: The Way of the Samurai (1999)",
+      "Quills (2000)",
+      "El laberinto del fauno (2006)",
+      "Låt den rätte komma in (2008)",
+      "In Bruges (2008)",
+      "Wristcutters: A Love Story (2006)",
+      "The Ice Storm (1997)",
+      "The Big Chill (1983)",
+      "Donnie Darko (2001)",
+      "The Royal Tenenbaums (2001)",
+      "Adaptation. (2002)",
+      "Igby Goes Down (2002)",
+      "Before the Devil Knows You're Dead (2007)",
+      "Sideways (2004)",
+      "Synecdoche, New York (2008)",
+      "No Country for Old Men (2007)",
+      "Melancholia (2011)",
+      "The Tree of Life (2011)",
+      "To the Wonder (2012)",
+      "Take Shelter (2011)",
+      "Persona (1966)",
+      "Viskningar och rop (1972)",
+      "Salinui chueok (2003)",
+      "Primer (2004)",
+      "Gwoemul (2006)",
+      "Bakjwi (2009)",
+      "Chugyeogja (2008)",
+      "Madeo (2009)",
+      "Ang-ma-reul bo-at-da (2010)",
+      "Upstream Color (2013)",
+      "American Psycho (2000)",
+      "Snatch (2000)",
+      "Little Miss Sunshine (2006)",
+      "The Darjeeling Limited (2007)",
+      "Coffee and Cigarettes (2003)",
+      "Broken Flowers (2005)",
+      "Down by Law (1986)",
+      "Mystery Train (1989)",
+      "Shallow Grave (1994)"
+    ],
+    "n_gt": 41,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"My Own Private Idaho (1991)\",\n      \"year\": 1991,\n      \"reason\": \"A drifting, melancholy outsider film that blends arthouse experimentation with aching introspection and emotional dislocation.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Naked (1993)\",\n      \"year\": 1993,\n      \"reason\": \"Its raw, intellectually abrasive portrait of alienation should appeal if you want something intense, unconventional, and unsentimental.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Dead Man (1995)\",\n      \"year\": 1995,\n      \"reason\": \"Jarmusch's hypnotic, offbeat western channels the same cool, nocturnal art-cinema mood and spiritual weariness you seem to value.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"The Doom Generation (1995)\",\n      \"year\": 1995,\n      \"reason\": \"A nihilistic, transgressive road movie with indie edge and emotional rot, fitting your taste for norm-breaking cinema over cheerful quirk.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Velvet Goldmine (1998)\",\n      \"year\": 1998,\n      \"reason\": \"It fuses music, identity, desire, and artifice into a lush but searching glam odyssey with real emotional undertow.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Drugstore Cowboy (1989)\",\n      \"year\": 1989,\n      \"reason\": \"Another chemically haunted, countercultural character study that treats addiction and drift with style, gravity, and introspection.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"The Double Life of Veronique (1991)\",\n      \"year\": 1991,\n      \"reason\": \"Its mysterious, soulful meditation on connection and inner life suits a preference for deeper themes and contemplative art-house atmosphere.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Wings of Desire (1987)\",\n      \"year\": 1987,\n      \"reason\": \"A deeply reflective film about loneliness, longing, and human experience that rewards an introspective rather than plot-driven viewing mood.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Under the Skin (2013)\",\n      \"year\": 2013,\n      \"reason\": \"Its austere, unsettling approach to identity and emptiness offers the kind of boundary-pushing, serious-minded cinema you are asking for.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"A Scanner Darkly (2006)\",\n      \"year\": 2006,\n      \"reason\": \"This fractured, paranoid adaptation turns drug culture and identity loss into a bleakly thoughtful, formally unconventional experience.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "My Own Private Idaho (1991)",
+        "year": 1991,
+        "reason": "A drifting, melancholy outsider film that blends arthouse experimentation with aching introspection and emotional dislocation.",
+        "aligned_title": "My Own Private Idaho (1991)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Naked (1993)",
+        "year": 1993,
+        "reason": "Its raw, intellectually abrasive portrait of alienation should appeal if you want something intense, unconventional, and unsentimental.",
+        "aligned_title": "Naked (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Dead Man (1995)",
+        "year": 1995,
+        "reason": "Jarmusch's hypnotic, offbeat western channels the same cool, nocturnal art-cinema mood and spiritual weariness you seem to value.",
+        "aligned_title": "Dead Man (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "The Doom Generation (1995)",
+        "year": 1995,
+        "reason": "A nihilistic, transgressive road movie with indie edge and emotional rot, fitting your taste for norm-breaking cinema over cheerful quirk.",
+        "aligned_title": "The Doom Generation (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Velvet Goldmine (1998)",
+        "year": 1998,
+        "reason": "It fuses music, identity, desire, and artifice into a lush but searching glam odyssey with real emotional undertow.",
+        "aligned_title": "Velvet Goldmine (1998)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Drugstore Cowboy (1989)",
+        "year": 1989,
+        "reason": "Another chemically haunted, countercultural character study that treats addiction and drift with style, gravity, and introspection.",
+        "aligned_title": "Drugstore Cowboy (1989)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Double Life of Veronique (1991)",
+        "year": 1991,
+        "reason": "Its mysterious, soulful meditation on connection and inner life suits a preference for deeper themes and contemplative art-house atmosphere.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Wings of Desire (1987)",
+        "year": 1987,
+        "reason": "A deeply reflective film about loneliness, longing, and human experience that rewards an introspective rather than plot-driven viewing mood.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Under the Skin (2013)",
+        "year": 2013,
+        "reason": "Its austere, unsettling approach to identity and emptiness offers the kind of boundary-pushing, serious-minded cinema you are asking for.",
+        "aligned_title": "Under the Skin (2013/I)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "A Scanner Darkly (2006)",
+        "year": 2006,
+        "reason": "This fractured, paranoid adaptation turns drug culture and identity loss into a bleakly thoughtful, formally unconventional experience.",
+        "aligned_title": "A Scanner Darkly (2006)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "ndcg@5": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2248,
+      "completion_tokens": 625,
+      "total_tokens": 2873
+    }
+  },
+  {
+    "sample_idx": 19,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include \"Wall Street\" (1987) and \"Margin Call\" (2011). I have a keen interest in corporate narratives, particularly those set in boardrooms that delve into the complexities of the business world.",
+    "ground_truth": [
+      "The Insider (1999)",
+      "The Social Network (2010)",
+      "Glengarry Glen Ross (1992)",
+      "Rogue Trader (1999)",
+      "Thank You for Smoking (2005)",
+      "Enron: The Smartest Guys in the Room (2005)",
+      "Inside Job (2010)",
+      "Swimming with Sharks (1994)",
+      "Network (1976)",
+      "Boiler Room (2000)",
+      "The Hudsucker Proxy (1994)"
+    ],
+    "n_gt": 11,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Glengarry Glen Ross (1992)\",\"year\":1992,\"reason\":\"A ferocious chamber piece of office politics and ruthless dealmaking that captures the verbal combat and moral corrosion you seem to want from boardroom-centered business drama.\"},{\"rank\":2,\"title\":\"The Big Short (2015)\",\"year\":2015,\"reason\":\"It turns financial complexity into gripping drama while exposing the arrogance, incentives, and systemic blindness behind high-level corporate decision-making.\"},{\"rank\":3,\"title\":\"Boiler Room (2000)\",\"year\":2000,\"reason\":\"This is a sharp, high-pressure look at sales-floor capitalism and ambition that pairs well with your interest in morally compromised business worlds.\"},{\"rank\":4,\"title\":\"Executive Suite (1954)\",\"year\":1954,\"reason\":\"A classic corporate power-struggle film built almost entirely around succession, strategy, and conflicting visions inside the executive class.\"},{\"rank\":5,\"title\":\"Michael Clayton (2007)\",\"year\":2007,\"reason\":\"Though filtered through legal thriller mechanics, it delivers an incisive portrait of corporate crisis management, institutional rot, and elite backroom maneuvering.\"},{\"rank\":6,\"title\":\"Other People's Money (1991)\",\"year\":1991,\"reason\":\"This smart corporate drama focuses on mergers, shareholder logic, and executive ethics in a way that directly fits your appetite for business-world complexity.\"},{\"rank\":7,\"title\":\"Barbarians at the Gate (1993)\",\"year\":1993,\"reason\":\"A lively, fact-based tale of leveraged buyouts and boardroom ego that gets deep into the spectacle and absurdity of corporate conquest.\"},{\"rank\":8,\"title\":\"The Hudsucker Proxy (1994)\",\"year\":1994,\"reason\":\"Beneath its stylized comedy lies a clever satire of executive scheming, shareholder manipulation, and corporate power structures.\"},{\"rank\":9,\"title\":\"Patterns (1956)\",\"year\":1956,\"reason\":\"This lean, intense drama is almost pure boardroom conflict, driven by ambition, loyalty, and the brutal psychological demands of corporate ascent.\"},{\"rank\":10,\"title\":\"Enron: The Smartest Guys in the Room (2005)\",\"year\":2005,\"reason\":\"A razor-sharp study of executive hubris and corporate fraud that should strongly appeal if you want business narratives centered on power, systems, and collapse.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Glengarry Glen Ross (1992)",
+        "year": 1992,
+        "reason": "A ferocious chamber piece of office politics and ruthless dealmaking that captures the verbal combat and moral corrosion you seem to want from boardroom-centered business drama.",
+        "aligned_title": "Glengarry Glen Ross (1992)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "The Big Short (2015)",
+        "year": 2015,
+        "reason": "It turns financial complexity into gripping drama while exposing the arrogance, incentives, and systemic blindness behind high-level corporate decision-making.",
+        "aligned_title": "The Big Short (2015)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Boiler Room (2000)",
+        "year": 2000,
+        "reason": "This is a sharp, high-pressure look at sales-floor capitalism and ambition that pairs well with your interest in morally compromised business worlds.",
+        "aligned_title": "Boiler Room (2000)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Executive Suite (1954)",
+        "year": 1954,
+        "reason": "A classic corporate power-struggle film built almost entirely around succession, strategy, and conflicting visions inside the executive class.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Michael Clayton (2007)",
+        "year": 2007,
+        "reason": "Though filtered through legal thriller mechanics, it delivers an incisive portrait of corporate crisis management, institutional rot, and elite backroom maneuvering.",
+        "aligned_title": "Michael Clayton (2007)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Other People's Money (1991)",
+        "year": 1991,
+        "reason": "This smart corporate drama focuses on mergers, shareholder logic, and executive ethics in a way that directly fits your appetite for business-world complexity.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Barbarians at the Gate (1993)",
+        "year": 1993,
+        "reason": "A lively, fact-based tale of leveraged buyouts and boardroom ego that gets deep into the spectacle and absurdity of corporate conquest.",
+        "aligned_title": "Barbarians at the Gate (1993) (TV)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "The Hudsucker Proxy (1994)",
+        "year": 1994,
+        "reason": "Beneath its stylized comedy lies a clever satire of executive scheming, shareholder manipulation, and corporate power structures.",
+        "aligned_title": "The Hudsucker Proxy (1994)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 9,
+        "title": "Patterns (1956)",
+        "year": 1956,
+        "reason": "This lean, intense drama is almost pure boardroom conflict, driven by ambition, loyalty, and the brutal psychological demands of corporate ascent.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Enron: The Smartest Guys in the Room (2005)",
+        "year": 2005,
+        "reason": "A razor-sharp study of executive hubris and corporate fraud that should strongly appeal if you want business narratives centered on power, systems, and collapse.",
+        "aligned_title": "Enron: The Smartest Guys in the Room (2005)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0909,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.1818,
+      "ndcg@5": 0.5087,
+      "precision@10": 0.4,
+      "recall@10": 0.3636,
+      "ndcg@10": 0.4632
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2193,
+      "completion_tokens": 507,
+      "total_tokens": 2700
+    }
+  },
+  {
+    "sample_idx": 20,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Alive (1993), Vertical Limit (2000), Open Water (2003), Sanctum (2011), The Canyon (2009), The Ruins (2008), Frozen (2010/I), The Grey (2011), Aftershock (2012), Scenic Route (2013), Frozen (2013/I), The Green Inferno (2013), Everest (2015), and Backcountry (2014/I). I have a strong interest in survival-themed films that explore human endurance and the struggle against nature.",
+    "ground_truth": [
+      "Wilderness (2006)",
+      "The Edge (1997)",
+      "Deliverance (1972)",
+      "Dreamcatcher (2003)",
+      "The Thing (1982)",
+      "The Thing (2011)",
+      "Green Room (2015)",
+      "The Way Back (2010)",
+      "Touching the Void (2003)",
+      "Open Grave (2013)",
+      "The Descent (2005)",
+      "All Is Lost (2013)",
+      "The Road (2009)",
+      "28 Days Later... (2002)",
+      "The Naked Prey (1965)"
+    ],
+    "n_gt": 15,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"The Edge (1997)\",\n      \"year\": 1997,\n      \"reason\": \"A razor-sharp survival story about men testing nerve, intelligence, and will against the wilderness.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"The Way Back (2010)\",\n      \"year\": 2010,\n      \"reason\": \"A brutal endurance journey where escape through hostile terrain becomes a test of human limits.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"The Descent (2005)\",\n      \"year\": 2005,\n      \"reason\": \"A claustrophobic fight for survival that turns nature and the underground into pure terror.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"The Abyss (1989)\",\n      \"year\": 1989,\n      \"reason\": \"An immersive survival ordeal in an unforgiving deep-sea environment with escalating physical and psychological strain.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The River Wild (1994)\",\n      \"year\": 1994,\n      \"reason\": \"A white-water survival thriller that pits ordinary people against violent nature and human danger.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Jaws (1975)\",\n      \"year\": 1975,\n      \"reason\": \"A classic survival suspense film where the open water becomes an arena of fear and endurance.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Touching the Void (2003)\",\n      \"year\": 2003,\n      \"reason\": \"A harrowing mountaineering survival tale centered on pain, resolve, and the will to live.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"127 Hours (2010)\",\n      \"year\": 2010,\n      \"reason\": \"A focused survival drama about one man's desperate struggle against isolation and the elements.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Alive (1993)\",\n      \"year\": 1993,\n      \"reason\": \"A devastating real-life survival story of extreme endurance in the mountains.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Arctic (2018)\",\n      \"year\": 2018,\n      \"reason\": \"A stark, emotionally lean survival film about perseverance against freezing isolation and nature's indifference.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Edge (1997)",
+        "year": 1997,
+        "reason": "A razor-sharp survival story about men testing nerve, intelligence, and will against the wilderness.",
+        "aligned_title": "The Edge (1997)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "The Way Back (2010)",
+        "year": 2010,
+        "reason": "A brutal endurance journey where escape through hostile terrain becomes a test of human limits.",
+        "aligned_title": "The Way Back (2010/I)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "The Descent (2005)",
+        "year": 2005,
+        "reason": "A claustrophobic fight for survival that turns nature and the underground into pure terror.",
+        "aligned_title": "The Descent (2005)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "The Abyss (1989)",
+        "year": 1989,
+        "reason": "An immersive survival ordeal in an unforgiving deep-sea environment with escalating physical and psychological strain.",
+        "aligned_title": "The Abyss (1989)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The River Wild (1994)",
+        "year": 1994,
+        "reason": "A white-water survival thriller that pits ordinary people against violent nature and human danger.",
+        "aligned_title": "The River Wild (1994)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Jaws (1975)",
+        "year": 1975,
+        "reason": "A classic survival suspense film where the open water becomes an arena of fear and endurance.",
+        "aligned_title": "Jaws (1975)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Touching the Void (2003)",
+        "year": 2003,
+        "reason": "A harrowing mountaineering survival tale centered on pain, resolve, and the will to live.",
+        "aligned_title": "Touching the Void (2003)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "127 Hours (2010)",
+        "year": 2010,
+        "reason": "A focused survival drama about one man's desperate struggle against isolation and the elements.",
+        "aligned_title": "127 Hours (2010)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Alive (1993)",
+        "year": 1993,
+        "reason": "A devastating real-life survival story of extreme endurance in the mountains.",
+        "aligned_title": "Alive (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Arctic (2018)",
+        "year": 2018,
+        "reason": "A stark, emotionally lean survival film about perseverance against freezing isolation and nature's indifference.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0667,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.1333,
+      "ndcg@5": 0.5087,
+      "precision@10": 0.3,
+      "recall@10": 0.2,
+      "ndcg@10": 0.4035
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2271,
+      "completion_tokens": 545,
+      "total_tokens": 2816
+    }
+  },
+  {
+    "sample_idx": 21,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Red Dawn (1984), Spies Like Us (1985), The Hunt for Red October (1990), and Red Dawn (2012). I have a particular affinity for films that delve into the themes of conflict and camaraderie, especially those set during the cold war era. I appreciate the War genre that these films embody, as they often explore the complexities of heroism and sacrifice in challenging times.",
+    "ground_truth": [
+      "Ice Station Zebra (1968)",
+      "Das Leben der Anderen (2006)",
+      "WarGames (1983)",
+      "Thirteen Days (2000)",
+      "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+      "The Ipcress File (1965)",
+      "The Spy Who Came in from the Cold (1965)",
+      "Funeral in Berlin (1966)",
+      "Three Days of the Condor (1975)",
+      "From Russia with Love (1963)",
+      "Billion Dollar Brain (1967)",
+      "Fail-Safe (1964)"
+    ],
+    "n_gt": 12,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"The Dirty Dozen (1967)\",\n      \"year\": 1967,\n      \"reason\": \"Its rough-edged team of soldiers turns conflict into a gripping camaraderie story built around sacrifice and wartime heroism.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Das Boot (1981)\",\n      \"year\": 1981,\n      \"reason\": \"This tense submarine classic delivers the same enclosed military suspense and brotherhood under pressure that makes Cold War and war films so compelling.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Ice Station Zebra (1968)\",\n      \"year\": 1968,\n      \"reason\": \"A Cold War mission full of mistrust, espionage, and military teamwork that strongly fits your taste for conflict-era heroics.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Where Eagles Dare (1968)\",\n      \"year\": 1968,\n      \"reason\": \"Its mission-based structure combines wartime danger, male bonding, and sacrifice with the kind of pulpy strategic action you seem to enjoy.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The Bedford Incident (1965)\",\n      \"year\": 1965,\n      \"reason\": \"A razor-sharp Cold War naval thriller that captures the paranoia, brinkmanship, and moral tension behind military duty.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Crimson Tide (1995)\",\n      \"year\": 1995,\n      \"reason\": \"Though post-Cold War, it channels nuclear-era anxiety and military conflict through a suspenseful story about loyalty, command, and sacrifice.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Uncommon Valor (1983)\",\n      \"year\": 1983,\n      \"reason\": \"This 1980s combat adventure emphasizes brotherhood and rescue under fire, making it a strong match for your interest in camaraderie-driven war narratives.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Firefox (1982)\",\n      \"year\": 1982,\n      \"reason\": \"Its Cold War setting, military stakes, and high-risk mission framework make it a natural fit for your liking of geopolitical conflict cinema.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"Tora! Tora! Tora! (1970)\",\n      \"year\": 1970,\n      \"reason\": \"This large-scale war film treats strategy, duty, and sacrifice with seriousness, giving you a more historically grounded version of conflict drama.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Kelly's Heroes (1970)\",\n      \"year\": 1970,\n      \"reason\": \"Because you also liked Spies Like Us, this is a smart crossover pick that blends wartime camaraderie with humor and mission-driven adventure.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Dirty Dozen (1967)",
+        "year": 1967,
+        "reason": "Its rough-edged team of soldiers turns conflict into a gripping camaraderie story built around sacrifice and wartime heroism.",
+        "aligned_title": "The Dirty Dozen (1967)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Das Boot (1981)",
+        "year": 1981,
+        "reason": "This tense submarine classic delivers the same enclosed military suspense and brotherhood under pressure that makes Cold War and war films so compelling.",
+        "aligned_title": "Das Boot (1981)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Ice Station Zebra (1968)",
+        "year": 1968,
+        "reason": "A Cold War mission full of mistrust, espionage, and military teamwork that strongly fits your taste for conflict-era heroics.",
+        "aligned_title": "Ice Station Zebra (1968)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Where Eagles Dare (1968)",
+        "year": 1968,
+        "reason": "Its mission-based structure combines wartime danger, male bonding, and sacrifice with the kind of pulpy strategic action you seem to enjoy.",
+        "aligned_title": "Where Eagles Dare (1968)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Bedford Incident (1965)",
+        "year": 1965,
+        "reason": "A razor-sharp Cold War naval thriller that captures the paranoia, brinkmanship, and moral tension behind military duty.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Crimson Tide (1995)",
+        "year": 1995,
+        "reason": "Though post-Cold War, it channels nuclear-era anxiety and military conflict through a suspenseful story about loyalty, command, and sacrifice.",
+        "aligned_title": "Crimson Tide (1995)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Uncommon Valor (1983)",
+        "year": 1983,
+        "reason": "This 1980s combat adventure emphasizes brotherhood and rescue under fire, making it a strong match for your interest in camaraderie-driven war narratives.",
+        "aligned_title": "Uncommon Valor (1983)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Firefox (1982)",
+        "year": 1982,
+        "reason": "Its Cold War setting, military stakes, and high-risk mission framework make it a natural fit for your liking of geopolitical conflict cinema.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Tora! Tora! Tora! (1970)",
+        "year": 1970,
+        "reason": "This large-scale war film treats strategy, duty, and sacrifice with seriousness, giving you a more historically grounded version of conflict drama.",
+        "aligned_title": "Tora! Tora! Tora! (1970)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Kelly's Heroes (1970)",
+        "year": 1970,
+        "reason": "Because you also liked Spies Like Us, this is a smart crossover pick that blends wartime camaraderie with humor and mission-driven adventure.",
+        "aligned_title": "Kelly's Heroes (1970)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.0833,
+      "ndcg@5": 0.1696,
+      "precision@10": 0.1,
+      "recall@10": 0.0833,
+      "ndcg@10": 0.11
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 640,
+      "total_tokens": 2902
+    }
+  },
+  {
+    "sample_idx": 22,
+    "query": "I want some recommendations of movies. One of my favorite movies is Hackers (1995). I enjoy films that revolve around hacking and technology, highlighting the intricacies of the IT world.",
+    "ground_truth": [
+      "Sneakers (1992)",
+      "WarGames (1983)"
+    ],
+    "n_gt": 2,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": null,
+    "parse_status": "failed",
+    "n_recommended": 0,
+    "recommendations": [],
+    "metrics": {},
+    "extra": null,
+    "token_usage": null
+  },
+  {
+    "sample_idx": 23,
+    "query": "I want some recommendations of movies. One of my favorite movies is Fight Club (1999). Some movies I really enjoy include Fight Club (1999) and Shutter Island (2010). I have an appreciation for films that explore complex psychological themes and narratives.",
+    "ground_truth": [
+      "The Prestige (2006)",
+      "Primal Fear (1996)",
+      "Memento (2000)",
+      "Donnie Darko (2001)",
+      "Brazil (1985)",
+      "Mulholland Dr. (2001)",
+      "Papurika (2006)",
+      "The Book of Eli (2010)",
+      "La montaña sagrada (1973)",
+      "Primer (2004)",
+      "Children of Men (2006)"
+    ],
+    "n_gt": 11,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Memento (2000)\",\"year\":2000,\"reason\":\"Its fractured structure and unstable point of view turn psychological disorientation into the core of the experience.\"},{\"rank\":2,\"title\":\"The Machinist (2004)\",\"year\":2004,\"reason\":\"A guilt-ridden protagonist spirals through paranoia, insomnia, and identity erosion in a way that strongly fits your taste.\"},{\"rank\":3,\"title\":\"Donnie Darko (2001)\",\"year\":2001,\"reason\":\"It blends troubled psychology, fractured reality, and existential unease into a deeply absorbing mind-bender.\"},{\"rank\":4,\"title\":\"Jacob's Ladder (1990)\",\"year\":1990,\"reason\":\"This is a harrowing descent into trauma and perception where reality itself becomes psychologically unstable.\"},{\"rank\":5,\"title\":\"Black Swan (2010)\",\"year\":2010,\"reason\":\"Its intense portrait of obsession and mental collapse makes psychological themes feel visceral and intimate.\"},{\"rank\":6,\"title\":\"American Psycho (2000)\",\"year\":2000,\"reason\":\"It offers an icy, satirical, and unreliable plunge into identity, alienation, and fractured selfhood.\"},{\"rank\":7,\"title\":\"Dark City (1998)\",\"year\":1998,\"reason\":\"Its noir-like mystery of manipulated memory and unstable identity should resonate if you enjoy reality-questioning narratives.\"},{\"rank\":8,\"title\":\"Mulholland Dr. (2001)\",\"year\":2001,\"reason\":\"Few films explore identity, desire, and dream logic with such haunting psychological complexity.\"},{\"rank\":9,\"title\":\"The Game (1997)\",\"year\":1997,\"reason\":\"It weaponizes paranoia and control, pulling its protagonist through a destabilizing psychological maze.\"},{\"rank\":10,\"title\":\"Perfect Blue (1997)\",\"year\":1997,\"reason\":\"This brilliant psychological thriller dissects identity collapse and blurred reality with unnerving intensity.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Memento (2000)",
+        "year": 2000,
+        "reason": "Its fractured structure and unstable point of view turn psychological disorientation into the core of the experience.",
+        "aligned_title": "Memento (2000)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "The Machinist (2004)",
+        "year": 2004,
+        "reason": "A guilt-ridden protagonist spirals through paranoia, insomnia, and identity erosion in a way that strongly fits your taste.",
+        "aligned_title": "The Machinist (2004)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Donnie Darko (2001)",
+        "year": 2001,
+        "reason": "It blends troubled psychology, fractured reality, and existential unease into a deeply absorbing mind-bender.",
+        "aligned_title": "Donnie Darko (2001)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "Jacob's Ladder (1990)",
+        "year": 1990,
+        "reason": "This is a harrowing descent into trauma and perception where reality itself becomes psychologically unstable.",
+        "aligned_title": "Jacob's Ladder (1990/I)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Black Swan (2010)",
+        "year": 2010,
+        "reason": "Its intense portrait of obsession and mental collapse makes psychological themes feel visceral and intimate.",
+        "aligned_title": "Black Swan (2010)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "American Psycho (2000)",
+        "year": 2000,
+        "reason": "It offers an icy, satirical, and unreliable plunge into identity, alienation, and fractured selfhood.",
+        "aligned_title": "American Psycho (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Dark City (1998)",
+        "year": 1998,
+        "reason": "Its noir-like mystery of manipulated memory and unstable identity should resonate if you enjoy reality-questioning narratives.",
+        "aligned_title": "Dark City (1998)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Mulholland Dr. (2001)",
+        "year": 2001,
+        "reason": "Few films explore identity, desire, and dream logic with such haunting psychological complexity.",
+        "aligned_title": "Mulholland Dr. (2001)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 9,
+        "title": "The Game (1997)",
+        "year": 1997,
+        "reason": "It weaponizes paranoia and control, pulling its protagonist through a destabilizing psychological maze.",
+        "aligned_title": "The Game (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Perfect Blue (1997)",
+        "year": 1997,
+        "reason": "This brilliant psychological thriller dissects identity collapse and blurred reality with unnerving intensity.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0909,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.1818,
+      "ndcg@5": 0.5087,
+      "precision@10": 0.3,
+      "recall@10": 0.2727,
+      "ndcg@10": 0.3996
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2184,
+      "completion_tokens": 415,
+      "total_tokens": 2599
+    }
+  },
+  {
+    "sample_idx": 24,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include De grønne slagtere (2003), Shaun of the Dead (2004), Hot Fuzz (2007), Severance (2006), In Bruges (2008), and Seven Psychopaths (2012). I appreciate a blend of dark humor and horror, particularly within the Comedy and Horror genres.",
+    "ground_truth": [
+      "Tucker and Dale vs Evil (2010)",
+      "Heathers (1988)",
+      "The Cabin in the Woods (2012)",
+      "The Evil Dead (1981)",
+      "Evil Dead II (1987)",
+      "Flandersui gae (2000)",
+      "DOA: Dead or Alive (2006)",
+      "Re-Animator (1985)",
+      "The Return of the Living Dead (1985)",
+      "Night of the Creeps (1986)",
+      "Braindead (1992)",
+      "Drag Me to Hell (2009)",
+      "Grabbers (2012)",
+      "Fargo (1996)",
+      "Kiss Kiss Bang Bang (2005)",
+      "Lucky Number Slevin (2006)",
+      "Attack the Block (2011)",
+      "Trolljegeren (2010)",
+      "The Perfect Host (2010)",
+      "The Brass Teapot (2012)"
+    ],
+    "n_gt": 20,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Evil Dead II (1987)\",\n      \"year\": 1987,\n      \"reason\": \"A perfect fusion of splatter horror, slapstick chaos, and gleeful absurdity.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Army of Darkness (1992)\",\n      \"year\": 1992,\n      \"reason\": \"Pushes horror-comedy into full-on cult fantasy with deadpan one-liners and monsters.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"What We Do in the Shadows (2014)\",\n      \"year\": 2014,\n      \"reason\": \"Mockumentary vampire comedy that turns supernatural horror into dry, escalating stupidity.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Tucker and Dale vs. Evil (2010)\",\n      \"year\": 2010,\n      \"reason\": \"A killer twist on slasher conventions built on misunderstanding, gore, and kindness.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"The Return of the Living Dead (1985)\",\n      \"year\": 1985,\n      \"reason\": \"Punk zombie mayhem with fast jokes, wild energy, and genuinely nasty horror.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Dead Alive (1992)\",\n      \"year\": 1992,\n      \"reason\": \"Peter Jackson’s outrageous gore-fest delivers cartoonishly excessive horror comedy.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Braindead (1992)\",\n      \"year\": 1992,\n      \"reason\": \"A deliriously gross undead farce that leans hard into black comedy and chaos.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Shaun of the Dead (2004)\",\n      \"year\": 2004,\n      \"reason\": \"Zombie apocalypse humor with heart, timing, and genre-savvy wit.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"The Frighteners (1996)\",\n      \"year\": 1996,\n      \"reason\": \"A supernatural comedy-horror blend with ghostly effects, dark laughs, and menace.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Black Sheep (2006)\",\n      \"year\": 2006,\n      \"reason\": \"A New Zealand creature-comedy that combines gore, absurdity, and deadpan humor.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Evil Dead II (1987)",
+        "year": 1987,
+        "reason": "A perfect fusion of splatter horror, slapstick chaos, and gleeful absurdity.",
+        "aligned_title": "Evil Dead II (1987)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Army of Darkness (1992)",
+        "year": 1992,
+        "reason": "Pushes horror-comedy into full-on cult fantasy with deadpan one-liners and monsters.",
+        "aligned_title": "Army of Darkness (1992)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "What We Do in the Shadows (2014)",
+        "year": 2014,
+        "reason": "Mockumentary vampire comedy that turns supernatural horror into dry, escalating stupidity.",
+        "aligned_title": "What We Do in the Shadows (2014)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Tucker and Dale vs. Evil (2010)",
+        "year": 2010,
+        "reason": "A killer twist on slasher conventions built on misunderstanding, gore, and kindness.",
+        "aligned_title": "Tucker and Dale vs Evil (2010)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 5,
+        "title": "The Return of the Living Dead (1985)",
+        "year": 1985,
+        "reason": "Punk zombie mayhem with fast jokes, wild energy, and genuinely nasty horror.",
+        "aligned_title": "The Return of the Living Dead (1985)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 6,
+        "title": "Dead Alive (1992)",
+        "year": 1992,
+        "reason": "Peter Jackson’s outrageous gore-fest delivers cartoonishly excessive horror comedy.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Braindead (1992)",
+        "year": 1992,
+        "reason": "A deliriously gross undead farce that leans hard into black comedy and chaos.",
+        "aligned_title": "Braindead (1992)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 8,
+        "title": "Shaun of the Dead (2004)",
+        "year": 2004,
+        "reason": "Zombie apocalypse humor with heart, timing, and genre-savvy wit.",
+        "aligned_title": "Shaun of the Dead (2004)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "The Frighteners (1996)",
+        "year": 1996,
+        "reason": "A supernatural comedy-horror blend with ghostly effects, dark laughs, and menace.",
+        "aligned_title": "The Frighteners (1996)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Black Sheep (2006)",
+        "year": 2006,
+        "reason": "A New Zealand creature-comedy that combines gore, absurdity, and deadpan humor.",
+        "aligned_title": "Black Sheep (2006)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.05,
+      "ndcg@1": 1.0,
+      "precision@5": 0.6,
+      "recall@5": 0.15,
+      "ndcg@5": 0.6164,
+      "precision@10": 0.4,
+      "recall@10": 0.2,
+      "ndcg@10": 0.4734
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2249,
+      "completion_tokens": 552,
+      "total_tokens": 2801
+    }
+  },
+  {
+    "sample_idx": 25,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include Halloween (1978), The Strangers (2008), Kill List (2011), and The Invitation (2015). I appreciate films that evoke a strong sense of fear and suspense, particularly in the horror genre.",
+    "ground_truth": [
+      "The Evil Dead (1981)",
+      "Evil Dead (2013)",
+      "Tucker and Dale vs Evil (2010)",
+      "Eraserhead (1977)",
+      "The Brood (1979)",
+      "Videodrome (1983)",
+      "The Fly (1986)",
+      "The Blair Witch Project (1999)",
+      "The Babadook (2014)",
+      "Alien (1979)",
+      "Aliens (1986)",
+      "Hellraiser (1987)",
+      "Alien³ (1992)",
+      "Alien: Resurrection (1997)",
+      "April Fool's Day (1986)",
+      "The Gate (1987)",
+      "Brain Damage (1988)",
+      "Pin (1988)",
+      "Nightbreed (1990)",
+      "In the Mouth of Madness (1994)",
+      "Prince of Darkness (1987)",
+      "The House of the Devil (2009)",
+      "A Nightmare on Elm Street (1984)",
+      "Pet Sematary (1989)",
+      "Candyman (1992)"
+    ],
+    "n_gt": 25,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": null,
+    "parse_status": "failed",
+    "n_recommended": 0,
+    "recommendations": [],
+    "metrics": {},
+    "extra": null,
+    "token_usage": null
+  },
+  {
+    "sample_idx": 26,
+    "query": "I want some recommendations of movies. One of my favorite movies is \"Der Untergang\" (2004). Some movies I really enjoy include \"Der Untergang\" (2004). I appreciate films that offer a gripping perspective on World War II and delve into the complexities of the historical context. I am particularly drawn to the war genre.",
+    "ground_truth": [
+      "Cross of Iron (1977)",
+      "Stalingrad (1993)",
+      "Die Brücke (1959)",
+      "Conspiracy Theory (1997)",
+      "Europa Europa (1990)",
+      "The Blue Max (1966)",
+      "Enemy at the Gates (2001)",
+      "Hotaru no haka (1988)",
+      "The Wild Bunch (1969)",
+      "The Longest Day (1962)",
+      "Napola - Elite für den Führer (2004)"
+    ],
+    "n_gt": 11,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Come and See (1985)\",\n      \"year\": 1985,\n      \"reason\": \"A harrowing ground-level view of World War II that confronts the human devastation and historical terror with overwhelming intensity.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"The Pianist (2002)\",\n      \"year\": 2002,\n      \"reason\": \"Its intimate perspective on survival inside Nazi-occupied Warsaw offers the kind of historically immersed wartime experience that fans of complex WWII drama often seek.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"Das Boot (1981)\",\n      \"year\": 1981,\n      \"reason\": \"This claustrophobic submarine epic excels at showing the psychological strain, moral ambiguity, and machinery of war from inside the German side.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"Stalingrad (1993)\",\n      \"year\": 1993,\n      \"reason\": \"A brutal German perspective on the Eastern Front that strips away heroism and emphasizes the collapse of men inside a catastrophic historical campaign.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Army of Shadows (1969)\",\n      \"year\": 1969,\n      \"reason\": \"Its sober, morally complex portrait of resistance under occupation captures the grim historical texture and human compromises of World War II.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Europa Europa (1990)\",\n      \"year\": 1990,\n      \"reason\": \"This extraordinary identity-and-survival story reveals the absurdity and danger of wartime Europe through a deeply personal historical lens.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Downfall of Berlin (1950)\",\n      \"year\": 1950,\n      \"reason\": \"As a contrasting older depiction of the war's end, it offers a fascinating historical artifact for someone interested in how World War II has been interpreted on screen.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Letters from Iwo Jima (2006)\",\n      \"year\": 2006,\n      \"reason\": \"Its compassionate enemy-side perspective and focus on doomed soldiers make it a powerful study of wartime complexity rather than simple spectacle.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"The Bridge (1959)\",\n      \"year\": 1959,\n      \"reason\": \"This devastating anti-war film examines the final collapse of Nazi Germany through youths trapped by ideology and historical momentum.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"A Hidden Life (2019)\",\n      \"year\": 2019,\n      \"reason\": \"By focusing on moral resistance within the Third Reich, it explores the ethical and historical complexities of wartime life beyond the battlefield.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Come and See (1985)",
+        "year": 1985,
+        "reason": "A harrowing ground-level view of World War II that confronts the human devastation and historical terror with overwhelming intensity.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "The Pianist (2002)",
+        "year": 2002,
+        "reason": "Its intimate perspective on survival inside Nazi-occupied Warsaw offers the kind of historically immersed wartime experience that fans of complex WWII drama often seek.",
+        "aligned_title": "The Pianist (2002)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Das Boot (1981)",
+        "year": 1981,
+        "reason": "This claustrophobic submarine epic excels at showing the psychological strain, moral ambiguity, and machinery of war from inside the German side.",
+        "aligned_title": "Das Boot (1981)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "Stalingrad (1993)",
+        "year": 1993,
+        "reason": "A brutal German perspective on the Eastern Front that strips away heroism and emphasizes the collapse of men inside a catastrophic historical campaign.",
+        "aligned_title": "Stalingrad (1993)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 5,
+        "title": "Army of Shadows (1969)",
+        "year": 1969,
+        "reason": "Its sober, morally complex portrait of resistance under occupation captures the grim historical texture and human compromises of World War II.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Europa Europa (1990)",
+        "year": 1990,
+        "reason": "This extraordinary identity-and-survival story reveals the absurdity and danger of wartime Europe through a deeply personal historical lens.",
+        "aligned_title": "Europa Europa (1990)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 7,
+        "title": "Downfall of Berlin (1950)",
+        "year": 1950,
+        "reason": "As a contrasting older depiction of the war's end, it offers a fascinating historical artifact for someone interested in how World War II has been interpreted on screen.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Letters from Iwo Jima (2006)",
+        "year": 2006,
+        "reason": "Its compassionate enemy-side perspective and focus on doomed soldiers make it a powerful study of wartime complexity rather than simple spectacle.",
+        "aligned_title": "Letters from Iwo Jima (2006)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "The Bridge (1959)",
+        "year": 1959,
+        "reason": "This devastating anti-war film examines the final collapse of Nazi Germany through youths trapped by ideology and historical momentum.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "A Hidden Life (2019)",
+        "year": 2019,
+        "reason": "By focusing on moral resistance within the Third Reich, it explores the ethical and historical complexities of wartime life beyond the battlefield.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.0909,
+      "ndcg@5": 0.1461,
+      "precision@10": 0.2,
+      "recall@10": 0.1818,
+      "ndcg@10": 0.1732
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2257,
+      "completion_tokens": 625,
+      "total_tokens": 2882
+    }
+  },
+  {
+    "sample_idx": 27,
+    "query": "I want some recommendations of movies. One of my favorite movies is **The Island** (2005) and **Oblivion** (2013). I enjoy films that explore themes of deception and reality, as indicated by the keywords associated with these movies, such as \"lie\" and \"it is.\"",
+    "ground_truth": [
+      "Total Recall (1990)",
+      "Total Recall (2012)",
+      "The Truman Show (1998)",
+      "The Matrix (1999)",
+      "The Matrix Reloaded (2003)",
+      "The Matrix Revolutions (2003)",
+      "Zoolander (2001)",
+      "Pandorum (2009)",
+      "Memento (2000)",
+      "Shutter Island (2010)",
+      "Logan's Run (1976)",
+      "Dark City (1998)",
+      "Vanilla Sky (2001)",
+      "The Village (2004)",
+      "The Game (1997)",
+      "Ikiru (1952)",
+      "On the Waterfront (1954)"
+    ],
+    "n_gt": 17,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\n  \"recommendations\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Dark City (1998)\",\n      \"year\": 1998,\n      \"reason\": \"A noir sci-fi labyrinth about false memories, manipulated reality, and a man hunting the truth behind his world.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"The Thirteenth Floor (1999)\",\n      \"year\": 1999,\n      \"reason\": \"A simulation mystery built around nested realities, identity, and the fear that existence itself is a lie.\"\n    },\n    {\n      \"rank\": 3,\n      \"title\": \"The Truman Show (1998)\",\n      \"year\": 1998,\n      \"reason\": \"A life manufactured as deception, with reality gradually revealed as a carefully constructed performance.\"\n    },\n    {\n      \"rank\": 4,\n      \"title\": \"A Scanner Darkly (2006)\",\n      \"year\": 2006,\n      \"reason\": \"A paranoid, reality-slipping story where surveillance, drugs, and fractured perception make truth unstable.\"\n    },\n    {\n      \"rank\": 5,\n      \"title\": \"Source Code (2011)\",\n      \"year\": 2011,\n      \"reason\": \"A tight sci-fi thriller about repeating lives, hidden truths, and discovering what version of reality is real.\"\n    },\n    {\n      \"rank\": 6,\n      \"title\": \"Total Recall (1990)\",\n      \"year\": 1990,\n      \"reason\": \"A classic identity puzzle that constantly asks whether the protagonist's life is memory, fabrication, or both.\"\n    },\n    {\n      \"rank\": 7,\n      \"title\": \"Moon (2009)\",\n      \"year\": 2009,\n      \"reason\": \"An isolated sci-fi mystery centered on corporate deception and the unsettling discovery of what one really is.\"\n    },\n    {\n      \"rank\": 8,\n      \"title\": \"Shutter Island (2010)\",\n      \"year\": 2010,\n      \"reason\": \"A psychological mystery whose entire structure revolves around concealment, misdirection, and shattered reality.\"\n    },\n    {\n      \"rank\": 9,\n      \"title\": \"The Prestige (2006)\",\n      \"year\": 2006,\n      \"reason\": \"A story of obsession built on secrets, doubles, and the idea that the truth is always hidden by illusion.\"\n    },\n    {\n      \"rank\": 10,\n      \"title\": \"Enemy (2013)\",\n      \"year\": 2013,\n      \"reason\": \"A surreal identity thriller where doubles, repression, and ambiguity turn reality into a creeping uncertainty.\"\n    }\n  ]\n}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Dark City (1998)",
+        "year": 1998,
+        "reason": "A noir sci-fi labyrinth about false memories, manipulated reality, and a man hunting the truth behind his world.",
+        "aligned_title": "Dark City (1998)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "The Thirteenth Floor (1999)",
+        "year": 1999,
+        "reason": "A simulation mystery built around nested realities, identity, and the fear that existence itself is a lie.",
+        "aligned_title": "The Thirteenth Floor (1999)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "The Truman Show (1998)",
+        "year": 1998,
+        "reason": "A life manufactured as deception, with reality gradually revealed as a carefully constructed performance.",
+        "aligned_title": "The Truman Show (1998)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 4,
+        "title": "A Scanner Darkly (2006)",
+        "year": 2006,
+        "reason": "A paranoid, reality-slipping story where surveillance, drugs, and fractured perception make truth unstable.",
+        "aligned_title": "A Scanner Darkly (2006)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Source Code (2011)",
+        "year": 2011,
+        "reason": "A tight sci-fi thriller about repeating lives, hidden truths, and discovering what version of reality is real.",
+        "aligned_title": "Source Code (2011)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Total Recall (1990)",
+        "year": 1990,
+        "reason": "A classic identity puzzle that constantly asks whether the protagonist's life is memory, fabrication, or both.",
+        "aligned_title": "Total Recall (1990)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 7,
+        "title": "Moon (2009)",
+        "year": 2009,
+        "reason": "An isolated sci-fi mystery centered on corporate deception and the unsettling discovery of what one really is.",
+        "aligned_title": "Moon (2009)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Shutter Island (2010)",
+        "year": 2010,
+        "reason": "A psychological mystery whose entire structure revolves around concealment, misdirection, and shattered reality.",
+        "aligned_title": "Shutter Island (2010)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 9,
+        "title": "The Prestige (2006)",
+        "year": 2006,
+        "reason": "A story of obsession built on secrets, doubles, and the idea that the truth is always hidden by illusion.",
+        "aligned_title": "The Prestige (2006)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Enemy (2013)",
+        "year": 2013,
+        "reason": "A surreal identity thriller where doubles, repression, and ambiguity turn reality into a creeping uncertainty.",
+        "aligned_title": "Enemy (2013)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.0588,
+      "ndcg@1": 1.0,
+      "precision@5": 0.4,
+      "recall@5": 0.1176,
+      "ndcg@5": 0.5087,
+      "precision@10": 0.4,
+      "recall@10": 0.2353,
+      "ndcg@10": 0.478
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2216,
+      "completion_tokens": 564,
+      "total_tokens": 2780
+    }
+  },
+  {
+    "sample_idx": 28,
+    "query": "I want some recommendations of movies. One of my favorite movies is Europa Report (2013). I enjoy the science fiction style.",
+    "ground_truth": [
+      "Another Earth (2011)",
+      "Gravity (2013)",
+      "Avatar (2009)",
+      "Alien (1979)",
+      "Aliens (1986)",
+      "Alien³ (1992)",
+      "Alien: Resurrection (1997)",
+      "Event Horizon (1997)",
+      "Sunshine (2007)",
+      "Melancholia (2011)",
+      "John Dies at the End (2012)",
+      "Safety Not Guaranteed (2012)"
+    ],
+    "n_gt": 12,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"Moon (2009)\",\"year\":2009,\"reason\":\"Like Europa Report, it delivers grounded, lonely science fiction built around isolation, mission logic, and a steadily deepening mystery.\"},{\"rank\":2,\"title\":\"Sunshine (2007)\",\"year\":2007,\"reason\":\"This is a tense space-mission film with a serious scientific atmosphere and a crew pushed to psychological and physical extremes.\"},{\"rank\":3,\"title\":\"Contact (1997)\",\"year\":1997,\"reason\":\"It captures the awe of real science meeting the unknown, making first-contact feel intellectually serious and emotionally resonant.\"},{\"rank\":4,\"title\":\"2001: A Space Odyssey (1968)\",\"year\":1968,\"reason\":\"If you enjoy thoughtful science fiction, this is one of the definitive experiences of cosmic mystery, realism, and human insignificance.\"},{\"rank\":5,\"title\":\"The Abyss (1989)\",\"year\":1989,\"reason\":\"Though set underwater rather than in space, it shares Europa Report's expedition-driven suspense and fascination with encountering the unknown.\"},{\"rank\":6,\"title\":\"Gattaca (1997)\",\"year\":1997,\"reason\":\"It offers a smart, restrained, idea-driven form of science fiction that values atmosphere, plausibility, and human ambition over spectacle.\"},{\"rank\":7,\"title\":\"Solaris (1972)\",\"year\":1972,\"reason\":\"This is a meditative, intelligent sci-fi journey where exploration of an alien phenomenon becomes emotionally and philosophically haunting.\"},{\"rank\":8,\"title\":\"Prospect (2018)\",\"year\":2018,\"reason\":\"Its gritty, believable world-building and hazardous off-world survival make it a strong match for grounded exploratory science fiction.\"},{\"rank\":9,\"title\":\"Aniara (2018)\",\"year\":2018,\"reason\":\"It takes the isolation and existential dread of space travel into a darker, more philosophical direction without losing realism.\"},{\"rank\":10,\"title\":\"Event Horizon (1997)\",\"year\":1997,\"reason\":\"If you want your space sci-fi to lean more intense and unsettling, this turns deep-space investigation into claustrophobic cosmic horror.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "Moon (2009)",
+        "year": 2009,
+        "reason": "Like Europa Report, it delivers grounded, lonely science fiction built around isolation, mission logic, and a steadily deepening mystery.",
+        "aligned_title": "Moon (2009)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 2,
+        "title": "Sunshine (2007)",
+        "year": 2007,
+        "reason": "This is a tense space-mission film with a serious scientific atmosphere and a crew pushed to psychological and physical extremes.",
+        "aligned_title": "Sunshine (2007)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 3,
+        "title": "Contact (1997)",
+        "year": 1997,
+        "reason": "It captures the awe of real science meeting the unknown, making first-contact feel intellectually serious and emotionally resonant.",
+        "aligned_title": "Contact (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "2001: A Space Odyssey (1968)",
+        "year": 1968,
+        "reason": "If you enjoy thoughtful science fiction, this is one of the definitive experiences of cosmic mystery, realism, and human insignificance.",
+        "aligned_title": "2001: A Space Odyssey (1968)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "The Abyss (1989)",
+        "year": 1989,
+        "reason": "Though set underwater rather than in space, it shares Europa Report's expedition-driven suspense and fascination with encountering the unknown.",
+        "aligned_title": "The Abyss (1989)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "Gattaca (1997)",
+        "year": 1997,
+        "reason": "It offers a smart, restrained, idea-driven form of science fiction that values atmosphere, plausibility, and human ambition over spectacle.",
+        "aligned_title": "Gattaca (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "Solaris (1972)",
+        "year": 1972,
+        "reason": "This is a meditative, intelligent sci-fi journey where exploration of an alien phenomenon becomes emotionally and philosophically haunting.",
+        "aligned_title": "Solyaris (1972)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Prospect (2018)",
+        "year": 2018,
+        "reason": "Its gritty, believable world-building and hazardous off-world survival make it a strong match for grounded exploratory science fiction.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Aniara (2018)",
+        "year": 2018,
+        "reason": "It takes the isolation and existential dread of space travel into a darker, more philosophical direction without losing realism.",
+        "aligned_title": "",
+        "in_pool": false,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "Event Horizon (1997)",
+        "year": 1997,
+        "reason": "If you want your space sci-fi to lean more intense and unsettling, this turns deep-space investigation into claustrophobic cosmic horror.",
+        "aligned_title": "Event Horizon (1997)",
+        "in_pool": true,
+        "is_hit": true
+      }
+    ],
+    "metrics": {
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "ndcg@1": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.0833,
+      "ndcg@5": 0.214,
+      "precision@10": 0.2,
+      "recall@10": 0.1667,
+      "ndcg@10": 0.2025
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2179,
+      "completion_tokens": 459,
+      "total_tokens": 2638
+    }
+  },
+  {
+    "sample_idx": 29,
+    "query": "I want some recommendations of movies. Some movies I really enjoy include *Dead Poets Society* (1989), *The Shawshank Redemption* (1994), and *Se7en* (1995). I appreciate classic films that delve into compelling narratives. My preferred genres are Thriller, which often captivates me with suspense and intricate plots.",
+    "ground_truth": [
+      "12 Angry Men (1957)",
+      "Vertigo (1958)",
+      "Lawrence of Arabia (1962)",
+      "Taxi Driver (1976)",
+      "JFK (1991)",
+      "The Silence of the Lambs (1991)",
+      "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+      "2001: A Space Odyssey (1968)",
+      "Badlands (1973)",
+      "The Goonies (1985)",
+      "The Godfather (1972)",
+      "The Godfather: Part II (1974)",
+      "Goodfellas (1990)",
+      "Shichinin no samurai (1954)",
+      "The Outlaw Josey Wales (1976)",
+      "The Warriors (1979)",
+      "Das Boot (1981)",
+      "Der Name der Rose (1986)",
+      "They Live (1988)",
+      "Born on the Fourth of July (1989)",
+      "Night on Earth (1991)",
+      "My Cousin Vinny (1992)",
+      "Twelve Monkeys (1995)",
+      "Paths of Glory (1957)",
+      "A Clockwork Orange (1971)",
+      "Barry Lyndon (1975)",
+      "Scarface (1983)"
+    ],
+    "n_gt": 27,
+    "strategy": "cot",
+    "model": "gpt-5.4",
+    "raw_output": "{\"recommendations\":[{\"rank\":1,\"title\":\"The Silence of the Lambs (1991)\",\"year\":1991,\"reason\":\"A masterfully constructed thriller with psychological intensity and a compelling cat-and-mouse narrative that should strongly appeal to your love of suspenseful classics.\"},{\"rank\":2,\"title\":\"Prisoners (2013)\",\"year\":2013,\"reason\":\"Its morally fraught investigation and mounting dread echo the dark pull of Se7en while delivering a deeply gripping narrative.\"},{\"rank\":3,\"title\":\"Zodiac (2007)\",\"year\":2007,\"reason\":\"This meticulous, obsession-driven thriller offers the same procedural tension and narrative depth that make intricate crime stories so absorbing.\"},{\"rank\":4,\"title\":\"The Fugitive (1993)\",\"year\":1993,\"reason\":\"A superbly paced classic thriller built on relentless suspense, intelligence, and a protagonist you stay emotionally invested in.\"},{\"rank\":5,\"title\":\"Mystic River (2003)\",\"year\":2003,\"reason\":\"Its heavy emotional stakes and layered mystery make it a strong fit if you want serious drama fused with thriller momentum.\"},{\"rank\":6,\"title\":\"L.A. Confidential (1997)\",\"year\":1997,\"reason\":\"A richly plotted neo-noir with sharp suspense and complex character dynamics that rewards anyone who values compelling narrative craft.\"},{\"rank\":7,\"title\":\"The Game (1997)\",\"year\":1997,\"reason\":\"David Fincher delivers another tightly wound thriller here, full of paranoia and narrative twists that should satisfy your taste for intricate plotting.\"},{\"rank\":8,\"title\":\"Rear Window (1954)\",\"year\":1954,\"reason\":\"A classic suspense landmark whose elegant setup and steadily escalating tension make it essential for lovers of compelling thrillers.\"},{\"rank\":9,\"title\":\"Memento (2000)\",\"year\":2000,\"reason\":\"Its fractured structure and mystery-driven storytelling create a cerebral, suspenseful experience anchored by a powerful central narrative hook.\"},{\"rank\":10,\"title\":\"The Third Man (1949)\",\"year\":1949,\"reason\":\"This atmospheric classic combines noir tension, moral complexity, and unforgettable storytelling in a way that matches your interest in enduring narrative-driven cinema.\"}]}",
+    "parse_status": "ok",
+    "n_recommended": 10,
+    "recommendations": [
+      {
+        "rank": 1,
+        "title": "The Silence of the Lambs (1991)",
+        "year": 1991,
+        "reason": "A masterfully constructed thriller with psychological intensity and a compelling cat-and-mouse narrative that should strongly appeal to your love of suspenseful classics.",
+        "aligned_title": "The Silence of the Lambs (1991)",
+        "in_pool": true,
+        "is_hit": true
+      },
+      {
+        "rank": 2,
+        "title": "Prisoners (2013)",
+        "year": 2013,
+        "reason": "Its morally fraught investigation and mounting dread echo the dark pull of Se7en while delivering a deeply gripping narrative.",
+        "aligned_title": "Prisoners (2013)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 3,
+        "title": "Zodiac (2007)",
+        "year": 2007,
+        "reason": "This meticulous, obsession-driven thriller offers the same procedural tension and narrative depth that make intricate crime stories so absorbing.",
+        "aligned_title": "Zodiac (2007)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 4,
+        "title": "The Fugitive (1993)",
+        "year": 1993,
+        "reason": "A superbly paced classic thriller built on relentless suspense, intelligence, and a protagonist you stay emotionally invested in.",
+        "aligned_title": "The Fugitive (1993)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 5,
+        "title": "Mystic River (2003)",
+        "year": 2003,
+        "reason": "Its heavy emotional stakes and layered mystery make it a strong fit if you want serious drama fused with thriller momentum.",
+        "aligned_title": "Mystic River (2003)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 6,
+        "title": "L.A. Confidential (1997)",
+        "year": 1997,
+        "reason": "A richly plotted neo-noir with sharp suspense and complex character dynamics that rewards anyone who values compelling narrative craft.",
+        "aligned_title": "L.A. Confidential (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 7,
+        "title": "The Game (1997)",
+        "year": 1997,
+        "reason": "David Fincher delivers another tightly wound thriller here, full of paranoia and narrative twists that should satisfy your taste for intricate plotting.",
+        "aligned_title": "The Game (1997)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 8,
+        "title": "Rear Window (1954)",
+        "year": 1954,
+        "reason": "A classic suspense landmark whose elegant setup and steadily escalating tension make it essential for lovers of compelling thrillers.",
+        "aligned_title": "Rear Window (1954)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 9,
+        "title": "Memento (2000)",
+        "year": 2000,
+        "reason": "Its fractured structure and mystery-driven storytelling create a cerebral, suspenseful experience anchored by a powerful central narrative hook.",
+        "aligned_title": "Memento (2000)",
+        "in_pool": true,
+        "is_hit": false
+      },
+      {
+        "rank": 10,
+        "title": "The Third Man (1949)",
+        "year": 1949,
+        "reason": "This atmospheric classic combines noir tension, moral complexity, and unforgettable storytelling in a way that matches your interest in enduring narrative-driven cinema.",
+        "aligned_title": "The Third Man (1949)",
+        "in_pool": true,
+        "is_hit": false
+      }
+    ],
+    "metrics": {
+      "precision@1": 1.0,
+      "recall@1": 0.037,
+      "ndcg@1": 1.0,
+      "precision@5": 0.2,
+      "recall@5": 0.037,
+      "ndcg@5": 0.3392,
+      "precision@10": 0.1,
+      "recall@10": 0.037,
+      "ndcg@10": 0.2201
+    },
+    "extra": null,
+    "token_usage": {
+      "prompt_tokens": 2229,
+      "completion_tokens": 463,
+      "total_tokens": 2692
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "run_tag": "gemini-3-flash-preview_zero_shot",
+  "model": "gemini-3-flash-preview",
+  "strategy": "zero_shot",
+  "backend": "apiapi",
+  "base_url": "https://apiapi.chat/v1",
+  "n_total": 30,
+  "n_valid": 30,
+  "avg_precision@1": 0.2667,
+  "avg_recall@1": 0.0329,
+  "avg_ndcg@1": 0.2667,
+  "avg_precision@5": 0.2333,
+  "avg_recall@5": 0.1108,
+  "avg_ndcg@5": 0.2568,
+  "avg_precision@10": 0.2133,
+  "avg_recall@10": 0.1778,
+  "avg_ndcg@10": 0.2513,
+  "parse_ok": 30,
+  "parse_partial": 0,
+  "parse_failed": 0
+}

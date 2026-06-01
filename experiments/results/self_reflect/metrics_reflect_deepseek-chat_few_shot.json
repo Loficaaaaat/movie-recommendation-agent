@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_deepseek-chat_few_shot",
+  "model": "deepseek-chat",
+  "strategy": "few_shot",
+  "backend": "deepseek",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 29,
+  "avg_agent_steps": 3.0,
+  "avg_precision@1": 0.4483,
+  "avg_recall@1": 0.0554,
+  "avg_ndcg@1": 0.4483,
+  "avg_precision@5": 0.3034,
+  "avg_recall@5": 0.1293,
+  "avg_ndcg@5": 0.3484,
+  "avg_precision@10": 0.2069,
+  "avg_recall@10": 0.1697,
+  "avg_ndcg@10": 0.2823,
+  "parse_ok": 29,
+  "parse_partial": 0,
+  "parse_failed": 1
+}

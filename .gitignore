@@ -1,0 +1,24 @@
+# Environment & secrets
+app/.env
+.env
+__pycache__/
+*.pyc
+
+# Large data files (download separately or rebuild with build_index.py)
+app/data/all_reviews.csv
+app/data/movie_embeddings.npy
+app/data/movie.index
+
+# Raw experiment data (too large for git)
+experiments/data_raw/
+experiments/results/*.zip
+
+# Session files
+app/chat_history/
+*.pkl
+
+# OS files
+.DS_Store
+
+# Virtual environment
+.venv/

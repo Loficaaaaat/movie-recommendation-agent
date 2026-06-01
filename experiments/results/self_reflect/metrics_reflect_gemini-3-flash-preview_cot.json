@@ -1,0 +1,22 @@
+{
+  "run_tag": "reflect_gemini-3-flash-preview_cot",
+  "model": "gemini-3-flash-preview",
+  "strategy": "cot",
+  "backend": "apiapi",
+  "agent_type": "self_reflection",
+  "n_total": 30,
+  "n_valid": 30,
+  "avg_agent_steps": 2.97,
+  "avg_precision@1": 0.2333,
+  "avg_recall@1": 0.0301,
+  "avg_ndcg@1": 0.2333,
+  "avg_precision@5": 0.2,
+  "avg_recall@5": 0.1013,
+  "avg_ndcg@5": 0.2303,
+  "avg_precision@10": 0.14,
+  "avg_recall@10": 0.1298,
+  "avg_ndcg@10": 0.1918,
+  "parse_ok": 30,
+  "parse_partial": 0,
+  "parse_failed": 0
+}

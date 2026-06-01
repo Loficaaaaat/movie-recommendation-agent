@@ -1,0 +1,21 @@
+{
+  "run_tag": "deepseek-chat_few_shot",
+  "model": "deepseek-chat",
+  "strategy": "few_shot",
+  "backend": "deepseek",
+  "base_url": "https://api.deepseek.com",
+  "n_total": 296,
+  "n_valid": 296,
+  "avg_precision@1": 0.3547,
+  "avg_recall@1": 0.0237,
+  "avg_ndcg@1": 0.3547,
+  "avg_precision@5": 0.2689,
+  "avg_recall@5": 0.0879,
+  "avg_ndcg@5": 0.2914,
+  "avg_precision@10": 0.2132,
+  "avg_recall@10": 0.1318,
+  "avg_ndcg@10": 0.2545,
+  "parse_ok": 294,
+  "parse_partial": 1,
+  "parse_failed": 1
+}

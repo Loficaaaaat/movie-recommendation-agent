@@ -1,0 +1,1 @@
+from app.assistants.recommender.recommender_assistant import RecommenderAssistant
